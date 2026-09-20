@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 5
+names: ['Pemotong', 'Pensil', 'Pulpen', 'Spidol', 'Tipe-X']
+
+roboflow:
+  workspace: rifky-putra-mahardika
+  project: test-anotasi
+  version: dataset
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/rifky-putra-mahardika/test-anotasi/dataset/dataset

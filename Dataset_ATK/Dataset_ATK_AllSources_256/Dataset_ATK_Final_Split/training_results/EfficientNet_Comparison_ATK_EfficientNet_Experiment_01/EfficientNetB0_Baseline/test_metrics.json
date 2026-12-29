@@ -1,0 +1,9 @@
+{
+    "model": "EfficientNetB0_Baseline",
+    "best_epoch": 14,
+    "test_accuracy": 0.9155555555555556,
+    "test_precision_macro": 0.9216661060900323,
+    "test_recall_macro": 0.9155555555555555,
+    "test_f1_macro": 0.9152004553825279,
+    "test_f1_weighted": 0.9152004553825278
+}

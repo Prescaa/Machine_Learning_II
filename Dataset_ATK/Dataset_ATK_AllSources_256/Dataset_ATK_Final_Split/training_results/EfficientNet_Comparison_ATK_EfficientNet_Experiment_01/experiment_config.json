@@ -1,0 +1,71 @@
+{
+    "experiment": "ATK EfficientNetB0 CBAM",
+    "baseline": "EfficientNet-B0",
+    "proposed_model": "EfficientNet-B0-CBAM",
+    "dataset": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256/Dataset_ATK_Final_Split",
+    "dataset_folder_name": "Dataset_ATK_AllSources_256",
+    "final_split_folder_name": "Dataset_ATK_Final_Split",
+    "result_directory": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256/Dataset_ATK_Final_Split/training_results/EfficientNet_Comparison_ATK_EfficientNet_Experiment_01",
+    "run_id": "ATK_EfficientNet_Experiment_01",
+    "input_size": 256,
+    "classes": [
+        "Pemotong",
+        "Pensil",
+        "Pulpen",
+        "Spidol",
+        "Tipe-X"
+    ],
+    "number_of_classes": 5,
+    "train_images": 1050,
+    "validation_images": 225,
+    "test_images": 225,
+    "batch_size": 32,
+    "maximum_epochs": 15,
+    "early_stopping_patience": 3,
+    "optimizer": "AdamW",
+    "loss": "CrossEntropyLoss",
+    "label_smoothing": 0.05,
+    "backbone_lr": 0.0001,
+    "head_lr": 0.001,
+    "weight_decay": 0.0001,
+    "pretrained_weights": "ImageNet",
+    "augmentation": "Training only",
+    "seed": 2026,
+    "device": "cuda",
+    "gpu_name": "Tesla T4",
+    "amp_enabled": true,
+    "fast_cuda": true,
+    "torch_num_threads": 2,
+    "maximum_training_seconds_total": 3000,
+    "maximum_training_minutes_total": 50.0,
+    "training_time_allocation": {
+        "EfficientNetB0_Baseline": 1500.0,
+        "ATK_EfficientNetB0_CBAM": 1500.0
+    },
+    "training_time_allocation_minutes_per_model": 25.0,
+    "training_time_limit_note": "Each epoch is completed and checkpointed before the time limit is checked again; therefore the actual elapsed time may slightly exceed the per-model allocation.",
+    "checkpoint_strategy": "Best checkpoint based on validation loss and full last checkpoint saved after every epoch",
+    "resume_checkpoint": "last_checkpoint.pth",
+    "resume_strategy": "Full resume from model, optimizer, scheduler, scaler, history and RNG states",
+    "checkpoint_selection_metric": "Validation Loss",
+    "primary_evaluation_metric": "Macro F1-score",
+    "secondary_evaluation_metrics": [
+        "Accuracy",
+        "Macro Precision",
+        "Macro Recall",
+        "Weighted F1-score"
+    ],
+    "evaluation_protocol": "Final test evaluation after both models complete training",
+    "xai_method": "Grad-CAM",
+    "xai_target_layer_by_model": {
+        "EfficientNetB0_Baseline": "backbone.features[-1]",
+        "ATK_EfficientNetB0_CBAM": "cbam"
+    },
+    "training_comparison_ready": true,
+    "completed_models": [
+        "EfficientNetB0_Baseline",
+        "ATK_EfficientNetB0_CBAM"
+    ],
+    "test_evaluation_completed": true,
+    "gradcam_completed": true
+}

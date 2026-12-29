@@ -1,0 +1,19 @@
+{
+    "dataset_root": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256",
+    "final_split_dir": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256/Dataset_ATK_Final_Split",
+    "classes": [
+        "Pensil",
+        "Pulpen",
+        "Tipe-X",
+        "Spidol",
+        "Pemotong"
+    ],
+    "total_images": 1500,
+    "train_per_class": 210,
+    "validation_per_class": 45,
+    "test_per_class": 45,
+    "manual_images_in_training": 150,
+    "image_size": 256,
+    "seed": 2026,
+    "grouping": "source_group_id + SHA-256 + pHash distance <= 4; manual photos assigned to training"
+}

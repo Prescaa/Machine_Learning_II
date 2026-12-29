@@ -1,0 +1,16 @@
+{
+    "model": "ResNet18_Comparator",
+    "total_parameters": 11179077,
+    "trainable_parameters": 11179077,
+    "best_epoch": 8,
+    "best_validation_loss": 0.37777454455693565,
+    "epochs_completed": 11,
+    "training_time_seconds": 100.10575222969055,
+    "training_time_this_run_seconds": 100.10575222969055,
+    "training_budget_seconds": 1500.0,
+    "training_status": "completed",
+    "resumed_from_checkpoint": false,
+    "resume_type": "new_training",
+    "best_checkpoint": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256/Dataset_ATK_Final_Split/training_results/EfficientNet_Comparison_ATK_EfficientNet_CBAM_ResNet18_Experiment_02/ResNet18_Comparator/best_model.pth",
+    "last_checkpoint": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256/Dataset_ATK_Final_Split/training_results/EfficientNet_Comparison_ATK_EfficientNet_CBAM_ResNet18_Experiment_02/ResNet18_Comparator/last_checkpoint.pth"
+}

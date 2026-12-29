@@ -1,0 +1,16 @@
+VALIDASI CHECKPOINT DAN ARSITEKTUR
+
+Ketiga checkpoint telah diuji secara lokal menggunakan PyTorch dan Torchvision.
+
+- EfficientNet-B0: state_dict berhasil dimuat dengan strict=True; output logits (1, 5); activation dan gradient Grad-CAM berhasil diperoleh pada backbone.features[-1].
+- EfficientNet-B0-CBAM: state_dict berhasil dimuat dengan strict=True; output logits (1, 5); activation dan gradient Grad-CAM berhasil diperoleh pada cbam.
+- ResNet-18: state_dict berhasil dimuat dengan strict=True; output logits (1, 5); activation dan gradient Grad-CAM berhasil diperoleh pada backbone.layer4[-1].
+
+Class order pada ketiga checkpoint cocok:
+Pemotong, Pensil, Pulpen, Spidol, Tipe-X.
+Input size di metadata checkpoint: 256.
+
+Batas pengujian:
+- Kode app.py berhasil lolos pemeriksaan sintaks Python.
+- Struktur model, pemuatan checkpoint, forward pass, serta perolehan gradien Grad-CAM berhasil diuji.
+- Antarmuka Streamlit belum dijalankan di lingkungan pembuat karena Streamlit tidak tersedia di sana. Jalankan pada komputer/Colab dengan dependensi di requirements.txt untuk pengujian UI.

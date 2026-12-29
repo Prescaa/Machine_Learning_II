@@ -1,0 +1,9 @@
+{
+    "model": "ATK_EfficientNetB0_CBAM",
+    "best_epoch": 12,
+    "test_accuracy": 0.9377777777777778,
+    "test_precision_macro": 0.9434216080155375,
+    "test_recall_macro": 0.9377777777777778,
+    "test_f1_macro": 0.9382142105294815,
+    "test_f1_weighted": 0.9382142105294815
+}

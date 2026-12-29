@@ -1,0 +1,8 @@
+﻿source,zip_file,status,format_detected,images_in_zip,annotation_files,annotations_seen,candidates_seen,images_saved,images_missing,unmapped_annotations,invalid_bbox,exact_duplicates_skipped,processing_errors,notes
+School Supplies,School Supplies.zip,Selesai,COCO,953,3,956,642,642,0,313,1,0,0,
+Objects in the Classroom,Objects in the Classroom.zip,Selesai,YOLO,4000,4000,5273,476,475,0,4797,0,1,0,Nama kelas dibaca dari objects in the classroom/data.yaml
+Pen Pencil,Pen Pencil.zip,Selesai,Folder/single-class fallback,120,0,0,80,80,0,0,0,0,0,
+Stationary,Stationary.zip,Selesai,COCO,741,3,756,310,310,0,446,0,0,0,
+Alat Tulis Kantor,Alat Tulis Kantor.zip,Selesai,COCO,463,3,1210,566,566,0,644,0,0,0,
+Correction Tape,Correction Tape.zip,Selesai,COCO,170,3,263,263,263,0,0,0,0,0,
+Dataset_ATK,Dataset_ATK.zip,Selesai,Folder/single-class fallback,150,0,0,150,150,0,0,0,0,0,

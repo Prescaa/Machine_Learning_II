@@ -1,0 +1,16 @@
+{
+    "model": "EfficientNetB0_Baseline",
+    "total_parameters": 4013953,
+    "trainable_parameters": 4013953,
+    "best_epoch": 5,
+    "best_validation_loss": 0.3950353717803955,
+    "epochs_completed": 5,
+    "training_time_seconds": 1760.6503467559814,
+    "training_time_this_run_seconds": 1760.6503467559814,
+    "training_budget_seconds": 1500.0,
+    "training_status": "time_budget_exhausted",
+    "resumed_from_checkpoint": false,
+    "resume_type": "new_training",
+    "best_checkpoint": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256/Dataset_ATK_Final_Split/training_results/EfficientNet_Comparison_ATK_EfficientNet_Experiment_01/EfficientNetB0_Baseline/best_model.pth",
+    "last_checkpoint": "/content/drive/MyDrive/Tugas Kuliah/Semester 7/ML2/Dataset/Dataset_ATK_AllSources_256/Dataset_ATK_Final_Split/training_results/EfficientNet_Comparison_ATK_EfficientNet_Experiment_01/EfficientNetB0_Baseline/last_checkpoint.pth"
+}

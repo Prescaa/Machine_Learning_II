@@ -1,0 +1,469 @@
+﻿class,source,source_image,output_path,brightness_mean,laplacian_variance,quality_flags
+Pulpen,School Supplies,test/20251208_120242_jpg.rf.9e08217eaeb616a547a32aeeeb53b24b.jpg,images/Pulpen/School_Supplies_000015_24290a5dce.jpg,129.495,9.78,Potensi buram
+Spidol,School Supplies,train/20251208_115307_jpg.rf.133f05993609e84a928fc165b01c028b.jpg,images/Spidol/School_Supplies_000197_178c485700.jpg,122.876,11.18,Potensi buram
+Pensil,School Supplies,train/20251208_134927_jpg.rf.7b71c43a17747764be27b606c4c0f46c.jpg,images/Pensil/School_Supplies_000247_95d21aa41f.jpg,32.345,1018.044,Terlalu gelap
+Pulpen,School Supplies,train/20251208_120413_jpg.rf.cc67556fe9425b6cdb4222843193e5df.jpg,images/Pulpen/School_Supplies_000271_db00a721df.jpg,37.221,457.09,Terlalu gelap
+Pulpen,School Supplies,train/20251208_105159_jpg.rf.f92deb2fe181ccdf379a09c00f7f5900.jpg,images/Pulpen/School_Supplies_000386_a4b9fb9838.jpg,115.127,1.548,Potensi buram
+Pulpen,School Supplies,train/20251208_110316_jpg.rf.33b9f1bed6fa1e0c9b9491aa7dc2fcfe.jpg,images/Pulpen/School_Supplies_000455_1d31c5115e.jpg,28.309,2781.701,Terlalu gelap
+Pulpen,School Supplies,train/20251208_105159_jpg.rf.a5cebd00e21858fd39f8abd1b965593f.jpg,images/Pulpen/School_Supplies_000552_50a3b19c7c.jpg,107.42,1.594,Potensi buram
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor193.jpg,images/Pemotong/Objects_in_the_Classroom_000651_2d284e2140.jpg,233.083,201.597,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor194.jpg,images/Pemotong/Objects_in_the_Classroom_000652_13ad7e8963.jpg,227.479,754.906,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor195.jpg,images/Pemotong/Objects_in_the_Classroom_000653_653dee172e.jpg,229.237,420.426,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor196.jpg,images/Pemotong/Objects_in_the_Classroom_000654_220a6ad729.jpg,235.473,912.927,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor197.jpg,images/Pemotong/Objects_in_the_Classroom_000655_c42946c145.jpg,224.712,1261.399,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor198.jpg,images/Pemotong/Objects_in_the_Classroom_000656_7ad490e44d.jpg,225.167,461.082,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor199.jpg,images/Pemotong/Objects_in_the_Classroom_000657_0d68256879.jpg,221.944,334.958,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/test/scissor200.jpg,images/Pemotong/Objects_in_the_Classroom_000658_d84287efa6.jpg,229.925,265.154,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen103.jpg,images/Pulpen/Objects_in_the_Classroom_000664_57a0ba4f9a.jpg,250.5,561.765,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen104.jpg,images/Pulpen/Objects_in_the_Classroom_000665_24e487ee91.jpg,222.625,265.519,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen107.jpg,images/Pulpen/Objects_in_the_Classroom_000668_5a88f9598f.jpg,228.511,1036.595,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen108.jpg,images/Pulpen/Objects_in_the_Classroom_000674_a859aad35b.jpg,233.724,125.274,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen108.jpg,images/Pulpen/Objects_in_the_Classroom_000675_3fe00a5199.jpg,229.555,129.707,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen108.jpg,images/Pulpen/Objects_in_the_Classroom_000676_b63084b2a2.jpg,229.857,219.406,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen108.jpg,images/Pulpen/Objects_in_the_Classroom_000678_4f977f716d.jpg,225.93,216.553,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen108.jpg,images/Pulpen/Objects_in_the_Classroom_000680_2d5589e08f.jpg,225.236,386.739,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen108.jpg,images/Pulpen/Objects_in_the_Classroom_000681_f57523378d.jpg,220.308,338.461,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen108.jpg,images/Pulpen/Objects_in_the_Classroom_000683_24ccbd5199.jpg,222.798,407.59,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen110.jpg,images/Pulpen/Objects_in_the_Classroom_000686_627b37b5eb.jpg,223.181,292.423,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen111.jpg,images/Pulpen/Objects_in_the_Classroom_000687_0131178043.jpg,230.785,473.472,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen114.jpg,images/Pulpen/Objects_in_the_Classroom_000690_a3c992b38f.jpg,223.281,390.462,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen115.jpg,images/Pulpen/Objects_in_the_Classroom_000691_b9a8fb0e0b.jpg,222.974,898.411,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen115.jpg,images/Pulpen/Objects_in_the_Classroom_000693_93543771b6.jpg,223.863,1050.577,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen115.jpg,images/Pulpen/Objects_in_the_Classroom_000695_851d962f18.jpg,225.188,881.037,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen116.jpg,images/Pulpen/Objects_in_the_Classroom_000696_6a59b58894.jpg,229.489,147.18,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen121.jpg,images/Pulpen/Objects_in_the_Classroom_000702_373d55693d.jpg,27.008,561.717,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen122.jpg,images/Pulpen/Objects_in_the_Classroom_000703_8d13940636.jpg,241.472,2825.03,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen124.jpg,images/Pulpen/Objects_in_the_Classroom_000705_a864a89af2.jpg,233.495,277.597,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen125.jpg,images/Pulpen/Objects_in_the_Classroom_000706_dc050243c4.jpg,224.982,2312.959,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen127.png,images/Pulpen/Objects_in_the_Classroom_000708_d78ff8e108.jpg,22.475,557.071,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen128.png,images/Pulpen/Objects_in_the_Classroom_000709_f8f70d4220.jpg,12.603,511.896,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen129.png,images/Pulpen/Objects_in_the_Classroom_000710_0fb4b61987.jpg,13.28,282.999,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen130.png,images/Pulpen/Objects_in_the_Classroom_000712_57ebbd9e31.jpg,35.097,856.07,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen133.png,images/Pulpen/Objects_in_the_Classroom_000715_4b774e4637.jpg,13.307,700.226,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen134.png,images/Pulpen/Objects_in_the_Classroom_000716_8ba43ec0f3.jpg,9.78,539.396,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen135.png,images/Pulpen/Objects_in_the_Classroom_000717_d24c274244.jpg,32.025,851.96,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen136.jpg,images/Pulpen/Objects_in_the_Classroom_000718_98cdac4bf3.jpg,222.528,721.295,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen137.jpg,images/Pulpen/Objects_in_the_Classroom_000719_3a0b782c41.jpg,229.806,1162.565,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen138.png,images/Pulpen/Objects_in_the_Classroom_000720_429392326c.jpg,14.253,687.559,Terlalu gelap
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen139.jpg,images/Pulpen/Objects_in_the_Classroom_000721_14a414403a.jpg,237.754,725.16,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen140.jpg,images/Pulpen/Objects_in_the_Classroom_000723_0d269b36a2.jpg,235.436,421.821,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen142.jpg,images/Pulpen/Objects_in_the_Classroom_000725_51629daf3a.jpg,221.118,623.41,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen143.jpg,images/Pulpen/Objects_in_the_Classroom_000726_31baf88c29.jpg,226.021,378.408,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen144.jpg,images/Pulpen/Objects_in_the_Classroom_000727_6385136664.jpg,220.175,384.988,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen147.jpg,images/Pulpen/Objects_in_the_Classroom_000730_573c6e1892.jpg,238.563,548.683,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen152.jpg,images/Pulpen/Objects_in_the_Classroom_000737_4bf7505bcb.jpg,233.512,571.87,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen153.jpg,images/Pulpen/Objects_in_the_Classroom_000738_d5b3595e93.jpg,232.813,406.644,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen155.jpg,images/Pulpen/Objects_in_the_Classroom_000740_44391c8115.jpg,239.33,882.306,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen156.jpg,images/Pulpen/Objects_in_the_Classroom_000741_0cc3f03bcd.jpg,231.464,1038.424,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen158.jpg,images/Pulpen/Objects_in_the_Classroom_000743_0be2d49a6f.jpg,223.686,1345.785,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen160.jpg,images/Pulpen/Objects_in_the_Classroom_000747_556b259e10.jpg,229.192,1669.669,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen41.jpg,images/Pulpen/Objects_in_the_Classroom_000782_d89a18f7ad.jpg,232.055,1302.993,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen42.jpg,images/Pulpen/Objects_in_the_Classroom_000783_40afda1fa7.jpg,222.773,357.557,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen43.jpg,images/Pulpen/Objects_in_the_Classroom_000784_95caaa206f.jpg,230.178,450.206,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen44.jpg,images/Pulpen/Objects_in_the_Classroom_000785_3135d6fa8c.jpg,224.154,614.423,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen45.jpg,images/Pulpen/Objects_in_the_Classroom_000786_9511e87bf2.jpg,227.787,428.146,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen46.jpg,images/Pulpen/Objects_in_the_Classroom_000787_85f8bd6ed0.jpg,237.059,399.599,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen47.jpg,images/Pulpen/Objects_in_the_Classroom_000788_f6041bdab9.jpg,236.451,2125.528,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen48.jpg,images/Pulpen/Objects_in_the_Classroom_000789_abae4e06d8.jpg,224.022,1290.94,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen49.jpg,images/Pulpen/Objects_in_the_Classroom_000790_4b0bf651a2.jpg,234.212,643.272,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen52.jpg,images/Pulpen/Objects_in_the_Classroom_000795_a17e6e0111.jpg,226.299,1547.089,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen53.jpg,images/Pulpen/Objects_in_the_Classroom_000796_e584995368.jpg,239.011,278.766,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen54.jpg,images/Pulpen/Objects_in_the_Classroom_000797_5c5b6f2e46.jpg,223.651,933.765,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen55.jpg,images/Pulpen/Objects_in_the_Classroom_000798_a5cf530814.jpg,234.434,332.606,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen58.jpg,images/Pulpen/Objects_in_the_Classroom_000802_ea70950eef.jpg,228.33,1347.473,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen58.jpg,images/Pulpen/Objects_in_the_Classroom_000803_21455cf3ad.jpg,233.419,1593.221,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen58.jpg,images/Pulpen/Objects_in_the_Classroom_000804_bf322f595c.jpg,231.927,1183.521,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen60.jpg,images/Pulpen/Objects_in_the_Classroom_000807_698a47cf81.jpg,220.975,356.924,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen61.jpg,images/Pulpen/Objects_in_the_Classroom_000808_a14c25719a.jpg,220.045,504.128,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen62.jpg,images/Pulpen/Objects_in_the_Classroom_000809_2f1f21695d.jpg,241.1,272.334,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen63.jpg,images/Pulpen/Objects_in_the_Classroom_000810_29b0512289.jpg,236.46,466.573,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen64.jpg,images/Pulpen/Objects_in_the_Classroom_000811_a662c28d98.jpg,239.142,68.629,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen69.jpg,images/Pulpen/Objects_in_the_Classroom_000823_8cf13af893.jpg,233.21,462.175,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen70.jpg,images/Pulpen/Objects_in_the_Classroom_000825_288772e352.jpg,220.382,584.612,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen71.jpg,images/Pulpen/Objects_in_the_Classroom_000829_9101846af9.jpg,247.413,1011.325,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen72.jpg,images/Pulpen/Objects_in_the_Classroom_000830_6173418eef.jpg,248.861,783.251,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen81.jpg,images/Pulpen/Objects_in_the_Classroom_000847_940898b567.jpg,220.412,1777.028,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen93.jpg,images/Pulpen/Objects_in_the_Classroom_000873_0931429486.jpg,228.232,1075.473,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen94.jpg,images/Pulpen/Objects_in_the_Classroom_000874_6008c3608e.jpg,235.055,3007.749,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen96.jpg,images/Pulpen/Objects_in_the_Classroom_000877_2682cdbc18.jpg,227.773,583.2,Terlalu terang
+Pulpen,Objects in the Classroom,objects in the classroom/data/images/train/pen99.jpg,images/Pulpen/Objects_in_the_Classroom_000881_2011b1f2a8.jpg,234.625,388.709,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor1.jpg,images/Pemotong/Objects_in_the_Classroom_000882_059a285df3.jpg,239.875,291.572,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor101.jpg,images/Pemotong/Objects_in_the_Classroom_000885_bd5ecfc936.jpg,243.243,791.227,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor104.jpg,images/Pemotong/Objects_in_the_Classroom_000888_2dc74eca8a.jpg,39.533,862.794,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor105.png,images/Pemotong/Objects_in_the_Classroom_000889_1458fa6471.jpg,20.187,1934.565,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor105.png,images/Pemotong/Objects_in_the_Classroom_000890_35c9382dbc.jpg,23.135,1323.873,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor106.png,images/Pemotong/Objects_in_the_Classroom_000891_67418e11e7.jpg,31.505,445.467,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor107.png,images/Pemotong/Objects_in_the_Classroom_000892_3a0a876617.jpg,28.597,1702.955,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor109.png,images/Pemotong/Objects_in_the_Classroom_000894_bdeb8e3dc1.jpg,28.799,2277.242,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor110.png,images/Pemotong/Objects_in_the_Classroom_000896_3a8e758a2e.jpg,31.295,480.768,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor113.png,images/Pemotong/Objects_in_the_Classroom_000899_b5e6b74eb3.jpg,4.604,28.167,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor116.png,images/Pemotong/Objects_in_the_Classroom_000902_e6484ff349.jpg,19.624,1791.81,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor117.png,images/Pemotong/Objects_in_the_Classroom_000903_0b315f0b0c.jpg,21.509,809.854,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor118.png,images/Pemotong/Objects_in_the_Classroom_000904_1309e3bea0.jpg,29.239,2473.519,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor12.jpg,images/Pemotong/Objects_in_the_Classroom_000906_0f6737b4da.jpg,227.394,520.731,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor121.png,images/Pemotong/Objects_in_the_Classroom_000908_6593fb2491.jpg,4.013,27.803,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor122.png,images/Pemotong/Objects_in_the_Classroom_000909_236edb95b8.jpg,28.515,726.6,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor124.png,images/Pemotong/Objects_in_the_Classroom_000911_eac32f12f2.jpg,31.747,2443.299,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor125.png,images/Pemotong/Objects_in_the_Classroom_000912_fd283063f6.jpg,24.543,1704.682,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor126.png,images/Pemotong/Objects_in_the_Classroom_000913_e98b306b00.jpg,28.322,822.57,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor127.png,images/Pemotong/Objects_in_the_Classroom_000914_e7215233a1.jpg,34.052,510.469,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor128.png,images/Pemotong/Objects_in_the_Classroom_000915_3381de4ca9.jpg,0.0,0.0,Terlalu gelap; Potensi buram
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor13.jpg,images/Pemotong/Objects_in_the_Classroom_000917_8fb1cf6091.jpg,225.619,296.029,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor130.png,images/Pemotong/Objects_in_the_Classroom_000918_b45d0d3da1.jpg,39.346,575.445,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor131.png,images/Pemotong/Objects_in_the_Classroom_000919_dd6a49513c.jpg,29.27,770.688,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor137.png,images/Pemotong/Objects_in_the_Classroom_000925_49be1d07bf.jpg,24.511,7854.026,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor138.jpg,images/Pemotong/Objects_in_the_Classroom_000926_4c73ebde97.jpg,236.949,621.594,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor139.jpg,images/Pemotong/Objects_in_the_Classroom_000927_a4199409fa.jpg,229.339,1303.002,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor140.png,images/Pemotong/Objects_in_the_Classroom_000929_4d6a696b8b.jpg,37.875,3159.312,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor144.jpg,images/Pemotong/Objects_in_the_Classroom_000933_4c642fe9b7.jpg,24.221,1798.948,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor147.png,images/Pemotong/Objects_in_the_Classroom_000936_93ba54d2be.jpg,32.789,2436.932,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor150.jpg,images/Pemotong/Objects_in_the_Classroom_000940_abfec42c4e.jpg,28.487,2301.866,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor153.png,images/Pemotong/Objects_in_the_Classroom_000943_20cb4e0e8f.jpg,21.681,3688.762,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor154.png,images/Pemotong/Objects_in_the_Classroom_000944_0405a7178f.jpg,30.327,11411.267,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor158.png,images/Pemotong/Objects_in_the_Classroom_000947_2cfa1b7aef.jpg,30.903,4551.964,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor159.png,images/Pemotong/Objects_in_the_Classroom_000948_d05e482723.jpg,3.435,1566.987,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor16.jpg,images/Pemotong/Objects_in_the_Classroom_000949_3577fcdf3f.jpg,235.279,190.154,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor160.png,images/Pemotong/Objects_in_the_Classroom_000950_3cfb20aa37.jpg,28.446,1845.06,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor18.jpg,images/Pemotong/Objects_in_the_Classroom_000952_943393933e.jpg,234.35,202.673,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor2.jpg,images/Pemotong/Objects_in_the_Classroom_000954_5519b99542.jpg,240.277,970.766,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor21.jpg,images/Pemotong/Objects_in_the_Classroom_000956_8616e1c6b6.jpg,233.875,781.796,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor22.jpg,images/Pemotong/Objects_in_the_Classroom_000957_c93b65ec4f.jpg,241.054,141.217,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor23.jpg,images/Pemotong/Objects_in_the_Classroom_000958_96344e5e23.jpg,233.179,134.311,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor25.jpg,images/Pemotong/Objects_in_the_Classroom_000960_22b3a75f09.jpg,226.075,454.951,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor31.jpg,images/Pemotong/Objects_in_the_Classroom_000967_e7059a7435.jpg,220.075,455.416,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor33.jpg,images/Pemotong/Objects_in_the_Classroom_000970_ddb6520c17.jpg,233.372,2359.016,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor33.jpg,images/Pemotong/Objects_in_the_Classroom_000971_bd3c704a6f.jpg,237.349,1536.103,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor34.jpg,images/Pemotong/Objects_in_the_Classroom_000972_d10350632c.jpg,226.987,796.077,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor35.jpg,images/Pemotong/Objects_in_the_Classroom_000973_99670b1af9.jpg,230.168,1129.713,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor37.jpg,images/Pemotong/Objects_in_the_Classroom_000975_5676c5e475.jpg,244.22,110.278,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor54.jpg,images/Pemotong/Objects_in_the_Classroom_000998_69fdfb7be1.jpg,220.42,1803.417,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor55.jpg,images/Pemotong/Objects_in_the_Classroom_000999_ae9f5fbd16.jpg,235.079,350.53,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor57.jpg,images/Pemotong/Objects_in_the_Classroom_001001_09626da93f.jpg,220.031,812.768,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor61.jpg,images/Pemotong/Objects_in_the_Classroom_001006_ae2f27073a.jpg,225.068,540.315,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor62.jpg,images/Pemotong/Objects_in_the_Classroom_001007_ba434a8b12.jpg,39.72,1679.436,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor65.jpg,images/Pemotong/Objects_in_the_Classroom_001011_7b255ff7f3.jpg,236.999,283.62,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor67.jpg,images/Pemotong/Objects_in_the_Classroom_001013_51d49350d0.jpg,237.709,283.506,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor7.jpg,images/Pemotong/Objects_in_the_Classroom_001016_7250ebd58b.jpg,236.727,270.247,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor70.jpg,images/Pemotong/Objects_in_the_Classroom_001017_35b40e6eb9.jpg,230.26,480.561,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor72.jpg,images/Pemotong/Objects_in_the_Classroom_001019_765610fd26.jpg,238.749,540.54,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor73.jpg,images/Pemotong/Objects_in_the_Classroom_001020_b6ecf64515.jpg,231.978,322.425,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor74.jpg,images/Pemotong/Objects_in_the_Classroom_001021_e6f9cca0f4.jpg,237.154,548.729,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor75.jpg,images/Pemotong/Objects_in_the_Classroom_001022_bcb1155056.jpg,228.483,425.949,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor76.jpg,images/Pemotong/Objects_in_the_Classroom_001023_d8e4ca07ac.jpg,222.55,604.457,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor76.jpg,images/Pemotong/Objects_in_the_Classroom_001024_ec22f54175.jpg,224.141,658.058,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor77.jpg,images/Pemotong/Objects_in_the_Classroom_001025_673f2b8a3a.jpg,234.52,249.139,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor78.jpg,images/Pemotong/Objects_in_the_Classroom_001026_6465e03292.jpg,229.691,169.249,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor78.jpg,images/Pemotong/Objects_in_the_Classroom_001027_c6996dc6a4.jpg,230.022,256.582,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor78.jpg,images/Pemotong/Objects_in_the_Classroom_001028_eaa635a866.jpg,231.464,474.832,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor79.jpg,images/Pemotong/Objects_in_the_Classroom_001029_fff6053f32.jpg,241.248,165.964,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor81.jpg,images/Pemotong/Objects_in_the_Classroom_001032_7af54d0c61.jpg,231.028,489.334,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor83.jpg,images/Pemotong/Objects_in_the_Classroom_001034_32d9f225b1.jpg,232.507,319.653,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor83.jpg,images/Pemotong/Objects_in_the_Classroom_001035_fd6a10e7f3.jpg,220.252,630.393,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor9.jpg,images/Pemotong/Objects_in_the_Classroom_001042_ad903d6fae.jpg,236.234,289.658,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor96.jpg,images/Pemotong/Objects_in_the_Classroom_001050_5d53af0b75.jpg,38.93,587.758,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/train/scissor97.jpg,images/Pemotong/Objects_in_the_Classroom_001051_8add425a25.jpg,224.369,3490.82,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor162.jpg,images/Pemotong/Objects_in_the_Classroom_001087_512ba885ce.jpg,237.276,293.768,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor164.jpg,images/Pemotong/Objects_in_the_Classroom_001089_7c6d26d06b.jpg,25.724,1809.322,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor165.jpg,images/Pemotong/Objects_in_the_Classroom_001090_6380714221.jpg,228.888,478.889,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor166.png,images/Pemotong/Objects_in_the_Classroom_001091_3dfc0defff.jpg,32.947,3042.626,Terlalu gelap
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor167.jpg,images/Pemotong/Objects_in_the_Classroom_001092_2b65bfad71.jpg,223.631,4593.661,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor168.jpg,images/Pemotong/Objects_in_the_Classroom_001093_ecb2ba5ff5.jpg,232.732,419.295,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor169.jpg,images/Pemotong/Objects_in_the_Classroom_001094_7a8d387027.jpg,234.939,189.845,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor171.jpg,images/Pemotong/Objects_in_the_Classroom_001096_88031e4a8c.jpg,238.388,497.096,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor172.jpg,images/Pemotong/Objects_in_the_Classroom_001097_5d92da5d8b.jpg,220.886,544.583,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor173.jpg,images/Pemotong/Objects_in_the_Classroom_001098_5a0ba4729e.jpg,229.459,1057.456,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor175.jpg,images/Pemotong/Objects_in_the_Classroom_001100_0f818970b7.jpg,247.661,262.687,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor176.jpg,images/Pemotong/Objects_in_the_Classroom_001101_48031e879d.jpg,232.895,593.324,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor177.jpg,images/Pemotong/Objects_in_the_Classroom_001102_b543965f59.jpg,229.354,299.569,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor178.jpg,images/Pemotong/Objects_in_the_Classroom_001103_61d2825532.jpg,233.404,192.27,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor180.jpg,images/Pemotong/Objects_in_the_Classroom_001105_c6ae71a3db.jpg,227.625,510.301,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor181.jpg,images/Pemotong/Objects_in_the_Classroom_001106_5f1be70b17.jpg,225.09,414.93,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor182.jpg,images/Pemotong/Objects_in_the_Classroom_001107_d471636926.jpg,224.522,396.994,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor183.jpg,images/Pemotong/Objects_in_the_Classroom_001108_ab79e906cc.jpg,236.696,2600.375,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor185.jpg,images/Pemotong/Objects_in_the_Classroom_001110_240d0101a3.jpg,238.146,2792.487,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor187.jpg,images/Pemotong/Objects_in_the_Classroom_001112_a380025544.jpg,239.267,93.525,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor188.jpg,images/Pemotong/Objects_in_the_Classroom_001113_d0013aa21b.jpg,227.14,348.908,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor189.jpg,images/Pemotong/Objects_in_the_Classroom_001114_47198cc8ee.jpg,236.878,157.1,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor190.jpg,images/Pemotong/Objects_in_the_Classroom_001115_f96c4f83d8.jpg,230.691,371.022,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor191.jpg,images/Pemotong/Objects_in_the_Classroom_001116_174b1771bf.jpg,221.838,471.921,Terlalu terang
+Pemotong,Objects in the Classroom,objects in the classroom/data/images/val/scissor192.jpg,images/Pemotong/Objects_in_the_Classroom_001117_a6b755b06b.jpg,222.163,553.386,Terlalu terang
+Spidol,Stationary,train/photo_2025-01-08_16-47-35_jpg.rf.02eac177e699b447d07ec5d5f05aa365.jpg,images/Spidol/Stationary_001398_4a44c70e46.jpg,92.662,6.999,Potensi buram
+Spidol,Stationary,train/photo_2025-01-08_16-47-35_jpg.rf.19df89350526c5159c783536e293d336.jpg,images/Spidol/Stationary_001417_5458de9d6e.jpg,95.859,4.472,Potensi buram
+Spidol,Stationary,train/photo_2025-01-08_16-47-35_jpg.rf.28d2dba2bcb67a3d04c5562f5780ccfc.jpg,images/Spidol/Stationary_001428_016e7fee78.jpg,101.513,3.314,Potensi buram
+Spidol,Stationary,train/photo_2025-01-08_16-42-26_jpg.rf.30f26f1383f2881351744cafe28f6c1b.jpg,images/Spidol/Stationary_001436_d6283dcbbb.jpg,99.479,3.986,Potensi buram
+Spidol,Stationary,train/photo_2025-01-08_16-42-26_jpg.rf.423e62e05c43da5db63eb398be36a28a.jpg,images/Spidol/Stationary_001466_26374f68ef.jpg,100.893,3.722,Potensi buram
+Spidol,Stationary,train/photo_2025-01-08_16-42-26_jpg.rf.4ea4b4b7d28ece4162f8554e537926d7.jpg,images/Spidol/Stationary_001479_5f31bee242.jpg,83.13,4.19,Potensi buram
+Pensil,Alat Tulis Kantor,test/40_png.rf.45d3aac367dfec7b2049963de6dd887a.jpg,images/Pensil/Alat_Tulis_Kantor_001513_1cd302759c.jpg,222.532,1446.528,Terlalu terang
+Pensil,Alat Tulis Kantor,test/297_jpg.rf.79c447b4a5b03e8308e17f8cdca73f0a.jpg,images/Pensil/Alat_Tulis_Kantor_001515_9d8e295e4c.jpg,224.711,162.55,Terlalu terang
+Pemotong,Alat Tulis Kantor,test/c14_jpg.rf.126bb4f16f8aa7bca047e753b0167f4c.jpg,images/Pemotong/Alat_Tulis_Kantor_001517_a9613cc4aa.jpg,230.836,86.888,Terlalu terang
+Pemotong,Alat Tulis Kantor,test/98VN32JNKNYO_jpg.rf.8c68572a3c96b7b4655efb1469a26f27.jpg,images/Pemotong/Alat_Tulis_Kantor_001518_c83fe4bb6f.jpg,226.343,327.962,Terlalu terang
+Pensil,Alat Tulis Kantor,test/55_jpg.rf.257abf44f9824c05bf483cd37b805b93.jpg,images/Pensil/Alat_Tulis_Kantor_001519_2277ae16e1.jpg,223.32,311.368,Terlalu terang
+Pemotong,Alat Tulis Kantor,test/U0AD3J1CMB4V_jpg.rf.820d904e30289850e35a92914a74aca9.jpg,images/Pemotong/Alat_Tulis_Kantor_001521_2da1de04c4.jpg,241.558,144.352,Terlalu terang
+Pensil,Alat Tulis Kantor,test/97_jpg.rf.859bb4658c92e9b8e11fc2797524018a.jpg,images/Pensil/Alat_Tulis_Kantor_001524_cccfa7c7b5.jpg,221.811,817.824,Terlalu terang
+Pensil,Alat Tulis Kantor,test/193_jpg.rf.2fe53d5c91b690bba62887dd3c9b06ff.jpg,images/Pensil/Alat_Tulis_Kantor_001528_29dccf6242.jpg,224.181,199.749,Terlalu terang
+Pensil,Alat Tulis Kantor,test/56_jpg.rf.2b28056bead11b0958ccccd91d2a9c7a.jpg,images/Pensil/Alat_Tulis_Kantor_001529_626c04cf14.jpg,231.973,165.22,Terlalu terang
+Pensil,Alat Tulis Kantor,test/213_jpg.rf.183c41a62d09c9b06dd6167896b36f99.jpg,images/Pensil/Alat_Tulis_Kantor_001530_0b822e2307.jpg,228.349,276.296,Terlalu terang
+Pulpen,Alat Tulis Kantor,test/8F2NTFNDB6M4_jpg.rf.bea8f7f2e216349a67db2002db8fc2ff.jpg,images/Pulpen/Alat_Tulis_Kantor_001537_a69ff6f401.jpg,238.263,263.184,Terlalu terang
+Pensil,Alat Tulis Kantor,test/132_jpg.rf.c29366dec45241ae830135c7194f9650.jpg,images/Pensil/Alat_Tulis_Kantor_001539_4f0b4a546a.jpg,226.297,1509.889,Terlalu terang
+Pulpen,Alat Tulis Kantor,test/7N1ZZU6Y0U0X_jpg.rf.c8ec28cf4a74c3171f147eae1aa1b5ec.jpg,images/Pulpen/Alat_Tulis_Kantor_001542_9fde823be0.jpg,232.915,432.758,Terlalu terang
+Pensil,Alat Tulis Kantor,test/401-35-_jpg.rf.ec97a93cc84a83c7598d0fe96f42dcd7.jpg,images/Pensil/Alat_Tulis_Kantor_001543_b654e767a2.jpg,228.904,4753.781,Terlalu terang
+Pulpen,Alat Tulis Kantor,test/MKBYSWKTA67N_jpg.rf.d9fa79c403e2fae75b9d7d8160ce4b50.jpg,images/Pulpen/Alat_Tulis_Kantor_001544_98daf8adee.jpg,242.732,188.515,Terlalu terang
+Pensil,Alat Tulis Kantor,test/291_jpg.rf.f44ad85d6a701ee3c97f45cea78bc824.jpg,images/Pensil/Alat_Tulis_Kantor_001549_c9f85ec1b9.jpg,226.453,514.023,Terlalu terang
+Pensil,Alat Tulis Kantor,test/255_jpg.rf.d5c01efe404d3edfad2233f88979fd45.jpg,images/Pensil/Alat_Tulis_Kantor_001550_2d28ac7a4b.jpg,220.117,447.04,Terlalu terang
+Pemotong,Alat Tulis Kantor,test/3TF1NGODK1CQ_jpg.rf.afae29a37717a8393a0ca7bf53557114.jpg,images/Pemotong/Alat_Tulis_Kantor_001551_f89e86b85e.jpg,249.422,259.636,Terlalu terang
+Spidol,Alat Tulis Kantor,test/s1_jpg.rf.dc056da69c17d99de3bf4d98a762775f.jpg,images/Spidol/Alat_Tulis_Kantor_001552_ca1367fa40.jpg,227.804,649.59,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/L6SRGQ5BDAFP_jpg.rf.ad68adcd6674b3b257d611e92f5d117d.jpg,images/Pemotong/Alat_Tulis_Kantor_001558_33a9de06e2.jpg,243.642,166.213,Terlalu terang
+Spidol,Alat Tulis Kantor,train/s4_jpg.rf.af92713e61897a45bbdc189f2bc47afa.jpg,images/Spidol/Alat_Tulis_Kantor_001563_26bb93a66e.jpg,222.656,536.765,Terlalu terang
+Pensil,Alat Tulis Kantor,train/401-17-_jpg.rf.b7f48c8fff455354cc76ff71ec4a969b.jpg,images/Pensil/Alat_Tulis_Kantor_001576_fdda4a648f.jpg,228.932,905.36,Terlalu terang
+Pensil,Alat Tulis Kantor,train/274_jpg.rf.bc5aa8969b2d3c6f664c6c150eadafc1.jpg,images/Pensil/Alat_Tulis_Kantor_001579_d73db616dc.jpg,235.592,59.363,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/4P492VXR2Y7O_jpg.rf.baa53722400dad2080c3edb453b0e4c8.jpg,images/Pemotong/Alat_Tulis_Kantor_001581_fce8c3b3cb.jpg,226.539,529.121,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/D5Y6OXD0YZAB_jpg.rf.c2a14cd811b8e2ca0e4b36512e16ab43.jpg,images/Pemotong/Alat_Tulis_Kantor_001582_482f224570.jpg,249.179,146.257,Terlalu terang
+Pensil,Alat Tulis Kantor,train/51_jpg.rf.c05464ed3dc54e66bee4893195d2e5b5.jpg,images/Pensil/Alat_Tulis_Kantor_001583_623c095337.jpg,233.626,377.526,Terlalu terang
+Pensil,Alat Tulis Kantor,train/70_jpg.rf.bc108b1d571e50d63e8d22fc16cdcbe4.jpg,images/Pensil/Alat_Tulis_Kantor_001588_ddb5615634.jpg,240.672,286.011,Terlalu terang
+Pensil,Alat Tulis Kantor,train/70_jpg.rf.bc108b1d571e50d63e8d22fc16cdcbe4.jpg,images/Pensil/Alat_Tulis_Kantor_001589_df19e08acf.jpg,236.723,352.222,Terlalu terang
+Pensil,Alat Tulis Kantor,train/70_jpg.rf.bc108b1d571e50d63e8d22fc16cdcbe4.jpg,images/Pensil/Alat_Tulis_Kantor_001590_ae2a51f95f.jpg,239.026,354.437,Terlalu terang
+Pensil,Alat Tulis Kantor,train/178_jpg.rf.c74b7b21c79b8f97d82a53ac5bbb4b25.jpg,images/Pensil/Alat_Tulis_Kantor_001592_41883cfe72.jpg,227.359,62.216,Terlalu terang
+Pensil,Alat Tulis Kantor,train/5_jpg.rf.cbc2d4cf65f44c0c1170b14507319562.jpg,images/Pensil/Alat_Tulis_Kantor_001593_4aa4018c5e.jpg,244.479,1212.606,Terlalu terang
+Pensil,Alat Tulis Kantor,train/401-16-_jpg.rf.c26d94e5554241751ca52abe28a4353e.jpg,images/Pensil/Alat_Tulis_Kantor_001594_7966ad3182.jpg,233.752,604.709,Terlalu terang
+Pensil,Alat Tulis Kantor,train/401-16-_jpg.rf.c26d94e5554241751ca52abe28a4353e.jpg,images/Pensil/Alat_Tulis_Kantor_001595_6eab110eb7.jpg,220.122,605.647,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/1K6I36QD78FX_jpg.rf.ccb3e70ba35933e5d9af26dc312137f6.jpg,images/Pulpen/Alat_Tulis_Kantor_001597_bbe54b7c4e.jpg,246.271,180.718,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/c11_jpg.rf.cf8189316cbf877122b2ab8c5194e948.jpg,images/Pemotong/Alat_Tulis_Kantor_001598_1b9f8bf96a.jpg,220.647,398.132,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/c11_jpg.rf.cf8189316cbf877122b2ab8c5194e948.jpg,images/Pemotong/Alat_Tulis_Kantor_001600_da1cf4adff.jpg,230.931,196.177,Terlalu terang
+Pensil,Alat Tulis Kantor,train/142_jpg.rf.ccdcecf12b171ff001f35a4a2dce8e59.jpg,images/Pensil/Alat_Tulis_Kantor_001603_d7871eb4fe.jpg,221.434,791.508,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/WOMFXCA43K87_jpg.rf.d50b69692c34309b8c2e070dd4b43b43.jpg,images/Pemotong/Alat_Tulis_Kantor_001608_9670a8e574.jpg,236.523,394.95,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/YVZH5PAI1U33_jpg.rf.d47614e9ffb68fed6179a7d71e605b9a.jpg,images/Pulpen/Alat_Tulis_Kantor_001609_99e23baa5c.jpg,242.967,618.228,Terlalu terang
+Pensil,Alat Tulis Kantor,train/39_jpg.rf.d57fd9fd863db1521a3dc996092956ae.jpg,images/Pensil/Alat_Tulis_Kantor_001613_74b2e1f189.jpg,232.03,59.36,Terlalu terang
+Pensil,Alat Tulis Kantor,train/81_jpg.rf.d40133caa16fe1afd89ce40b7d6a36dc.jpg,images/Pensil/Alat_Tulis_Kantor_001616_d4783be83e.jpg,229.783,297.27,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/ZYO5P4IWX24C_jpg.rf.d45652a37f39dd82fb6a96fc6414bc9a.jpg,images/Pemotong/Alat_Tulis_Kantor_001618_c530df5577.jpg,240.12,425.239,Terlalu terang
+Pensil,Alat Tulis Kantor,train/10_jpg.rf.d901500aae133bb906fbb91fc294dc82.jpg,images/Pensil/Alat_Tulis_Kantor_001622_3b217a58b2.jpg,234.05,285.113,Terlalu terang
+Pensil,Alat Tulis Kantor,train/26_png.rf.de925cf385b43cd477ea6008fd0b1433.jpg,images/Pensil/Alat_Tulis_Kantor_001630_7f34f88477.jpg,236.371,922.674,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/I73JGC5IIJUL_jpg.rf.dd636bae149b3625e51a80398269ace9.jpg,images/Pemotong/Alat_Tulis_Kantor_001632_ddfb0c8f52.jpg,242.318,185.737,Terlalu terang
+Pensil,Alat Tulis Kantor,train/293_jpg.rf.e0b8f632d32518cb677e8c73a6b4045d.jpg,images/Pensil/Alat_Tulis_Kantor_001635_bd25ebabc3.jpg,221.793,46.349,Terlalu terang
+Pensil,Alat Tulis Kantor,train/293_jpg.rf.e0b8f632d32518cb677e8c73a6b4045d.jpg,images/Pensil/Alat_Tulis_Kantor_001637_30b548de0b.jpg,220.531,51.963,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/XX6UYUCDCW96_jpg.rf.e4767110451ba3161d9ce3d48cba9ee5.jpg,images/Pemotong/Alat_Tulis_Kantor_001650_51a584c26a.jpg,238.805,116.342,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/0OJBD1W2AQID_jpg.rf.f03eda7c73c808423e5c9b3bf9eca7c7.jpg,images/Pemotong/Alat_Tulis_Kantor_001653_d8fa719086.jpg,220.628,740.416,Terlalu terang
+Pensil,Alat Tulis Kantor,train/83_jpg.rf.eba33521a70743a2780b6c59723e0313.jpg,images/Pensil/Alat_Tulis_Kantor_001656_e7929a8159.jpg,238.806,224.59,Terlalu terang
+Pensil,Alat Tulis Kantor,train/18_jpg.rf.ead3f28f04074fdb4563922f2ea3223d.jpg,images/Pensil/Alat_Tulis_Kantor_001658_5cf36a6318.jpg,237.732,827.528,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/c1_jpg.rf.ed9a3b2339b4e3b08ac1dda01c68e4b6.jpg,images/Pemotong/Alat_Tulis_Kantor_001662_8cf88b6794.jpg,222.862,930.441,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/XJ3VYWF5B794_jpg.rf.e5b187209aec544bcd82abe4908e5087.jpg,images/Pulpen/Alat_Tulis_Kantor_001668_4ef7f4fcbb.jpg,223.889,986.618,Terlalu terang
+Pensil,Alat Tulis Kantor,train/401-30-_jpg.rf.f2ba9142cd5bbd89b1c977821022a627.jpg,images/Pensil/Alat_Tulis_Kantor_001671_8b699c9721.jpg,226.915,325.81,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/88FLA5CNGAND_jpg.rf.e9cf07bdf2d751e78f23ac49a3b126f6.jpg,images/Pemotong/Alat_Tulis_Kantor_001674_fa531d3d70.jpg,238.904,146.331,Terlalu terang
+Pensil,Alat Tulis Kantor,train/3_jpg.rf.fb37a4a49d9d1e03899cdb6bb6cd1bfe.jpg,images/Pensil/Alat_Tulis_Kantor_001677_a5f2652be5.jpg,230.448,248.39,Terlalu terang
+Pensil,Alat Tulis Kantor,train/131_jpg.rf.fbb6e84841a6030179b2c4bec3a6a8a0.jpg,images/Pensil/Alat_Tulis_Kantor_001680_1bbd60a9a7.jpg,240.818,230.938,Terlalu terang
+Pensil,Alat Tulis Kantor,train/401-43-_jpg.rf.fe32713f9503c59293eaa6d3c55f2675.jpg,images/Pensil/Alat_Tulis_Kantor_001681_8748996f83.jpg,217.604,5.427,Potensi buram
+Pensil,Alat Tulis Kantor,train/79_jpg.rf.fd000565a1235da99624f5ac05320752.jpg,images/Pensil/Alat_Tulis_Kantor_001682_5225280417.jpg,220.292,506.118,Terlalu terang
+Pensil,Alat Tulis Kantor,train/248_jpg.rf.f5a3465631b45b44eb1071cce46b4b48.jpg,images/Pensil/Alat_Tulis_Kantor_001683_998eeebfdf.jpg,240.228,210.861,Terlalu terang
+Pensil,Alat Tulis Kantor,train/61_png.rf.fb2936fc66677244c18679b8424650f6.jpg,images/Pensil/Alat_Tulis_Kantor_001684_f236ff0c96.jpg,248.187,88.604,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/6BL04LFBFPQ0_jpg.rf.ff86e62040f92441099c932b2acea945.jpg,images/Pulpen/Alat_Tulis_Kantor_001686_066f34a085.jpg,233.663,580.841,Terlalu terang
+Pensil,Alat Tulis Kantor,train/159_jpg.rf.fd6eeb0fae5c82df57e7ccb13a2d7097.jpg,images/Pensil/Alat_Tulis_Kantor_001693_b816a070ef.jpg,236.287,1263.281,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/PYLAD1RAZDOH_jpg.rf.052906b3f060ff23371a578784a2ea3a.jpg,images/Pulpen/Alat_Tulis_Kantor_001702_30f0b41a7f.jpg,238.075,738.619,Terlalu terang
+Spidol,Alat Tulis Kantor,train/s10_jpg.rf.0a6480a793231742d378bf61d89abd1e.jpg,images/Spidol/Alat_Tulis_Kantor_001706_2ec9548269.jpg,220.457,943.233,Terlalu terang
+Spidol,Alat Tulis Kantor,train/s10_jpg.rf.0a6480a793231742d378bf61d89abd1e.jpg,images/Spidol/Alat_Tulis_Kantor_001707_5498d479b0.jpg,224.026,674.075,Terlalu terang
+Spidol,Alat Tulis Kantor,train/s10_jpg.rf.0a6480a793231742d378bf61d89abd1e.jpg,images/Spidol/Alat_Tulis_Kantor_001708_3763124329.jpg,222.185,527.529,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/D50NXX9V7EXM_jpg.rf.0c21b743a5934031d0cac67fb2db2fe3.jpg,images/Pulpen/Alat_Tulis_Kantor_001710_a8461b0758.jpg,238.934,295.907,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/3JVDITO4UR4S_jpg.rf.004bd60d54d9e5d6d8e824b6b28d0940.jpg,images/Pemotong/Alat_Tulis_Kantor_001711_ccf92a8405.jpg,241.948,411.127,Terlalu terang
+Pensil,Alat Tulis Kantor,train/146_jpg.rf.0a72d0f640270472340efa0488a40e96.jpg,images/Pensil/Alat_Tulis_Kantor_001712_34921f890b.jpg,235.174,141.103,Terlalu terang
+Pensil,Alat Tulis Kantor,train/146_jpg.rf.0a72d0f640270472340efa0488a40e96.jpg,images/Pensil/Alat_Tulis_Kantor_001713_672ebfc40a.jpg,224.075,579.192,Terlalu terang
+Pensil,Alat Tulis Kantor,train/290_jpg.rf.0b50d30677003affde6c3d4188bc12f3.jpg,images/Pensil/Alat_Tulis_Kantor_001718_52ac1ff547.jpg,235.216,120.913,Terlalu terang
+Pensil,Alat Tulis Kantor,train/290_jpg.rf.0b50d30677003affde6c3d4188bc12f3.jpg,images/Pensil/Alat_Tulis_Kantor_001719_bcbc0e9cb7.jpg,227.524,114.286,Terlalu terang
+Pensil,Alat Tulis Kantor,train/290_jpg.rf.0b50d30677003affde6c3d4188bc12f3.jpg,images/Pensil/Alat_Tulis_Kantor_001720_c4fc2adf27.jpg,233.336,81.557,Terlalu terang
+Pensil,Alat Tulis Kantor,train/46_png.rf.12bf9fa605c714b87f121f8638b937ba.jpg,images/Pensil/Alat_Tulis_Kantor_001726_ede10464af.jpg,242.526,181.114,Terlalu terang
+Spidol,Alat Tulis Kantor,train/s14_jpg.rf.0bc4ac96db7bd8f76d436d500b6712df.jpg,images/Spidol/Alat_Tulis_Kantor_001727_8025667e8e.jpg,228.936,430.059,Terlalu terang
+Pensil,Alat Tulis Kantor,train/156_jpg.rf.1adb4009badc2f09274dd2f29e5b9684.jpg,images/Pensil/Alat_Tulis_Kantor_001729_97e41c6569.jpg,220.596,723.903,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/PH3VGNWDN8TG_jpg.rf.152a04f38867e57185fd246db379be03.jpg,images/Pulpen/Alat_Tulis_Kantor_001732_5a91132009.jpg,246.883,94.27,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/1QJ7LZMAFUKY_jpg.rf.1ca3585693df340783114a87e58705e9.jpg,images/Pulpen/Alat_Tulis_Kantor_001733_9bb94e1c41.jpg,244.245,553.939,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/8WFJ3W2VZ17S_jpg.rf.20d4322dcc6a06e3468de6949b44d001.jpg,images/Pulpen/Alat_Tulis_Kantor_001735_d265034a0d.jpg,221.962,685.528,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/RZJ9K1GX1RRI_jpg.rf.17ac8b03e5003fd4cc22973621fb190c.jpg,images/Pulpen/Alat_Tulis_Kantor_001736_ccfb6c8d51.jpg,239.497,442.319,Terlalu terang
+Pensil,Alat Tulis Kantor,train/239_jpg.rf.22e24a04e9ce6c0afb526860b3ab5ee1.jpg,images/Pensil/Alat_Tulis_Kantor_001737_531394e4ea.jpg,220.331,335.091,Terlalu terang
+Pensil,Alat Tulis Kantor,train/4_png.rf.247d7af668d2f096cdf99b154d3b2f10.jpg,images/Pensil/Alat_Tulis_Kantor_001740_0eddc2f350.jpg,247.073,229.94,Terlalu terang
+Pensil,Alat Tulis Kantor,train/283_jpg.rf.2476135ad60c2f2929a0736644e7cf4c.jpg,images/Pensil/Alat_Tulis_Kantor_001742_6899c43e95.jpg,229.003,1985.676,Terlalu terang
+Pensil,Alat Tulis Kantor,train/283_jpg.rf.2476135ad60c2f2929a0736644e7cf4c.jpg,images/Pensil/Alat_Tulis_Kantor_001743_459fff6b8f.jpg,228.558,2042.52,Terlalu terang
+Pensil,Alat Tulis Kantor,train/283_jpg.rf.2476135ad60c2f2929a0736644e7cf4c.jpg,images/Pensil/Alat_Tulis_Kantor_001744_4fce82a083.jpg,228.376,2045.466,Terlalu terang
+Pensil,Alat Tulis Kantor,train/99_jpg.rf.2493f87c992d1ce5357f56deea5a118a.jpg,images/Pensil/Alat_Tulis_Kantor_001749_b198cec24f.jpg,223.522,286.639,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/3RP8PF9U0LWN_jpg.rf.2ac2f771e672ed61f2fab3bb01b91735.jpg,images/Pemotong/Alat_Tulis_Kantor_001750_07dfafdee9.jpg,241.261,771.191,Terlalu terang
+Pensil,Alat Tulis Kantor,train/278_jpg.rf.2659f338e9544e76cafa1ab61f3ff415.jpg,images/Pensil/Alat_Tulis_Kantor_001756_3d876e14b7.jpg,230.635,331.302,Terlalu terang
+Pensil,Alat Tulis Kantor,train/227_jpg.rf.258e6f800fa71abf165744fc94b667f2.jpg,images/Pensil/Alat_Tulis_Kantor_001761_3e1e36abc0.jpg,247.647,38.115,Terlalu terang
+Pensil,Alat Tulis Kantor,train/130_jpg.rf.2714d199d88422e05f563777bb489577.jpg,images/Pensil/Alat_Tulis_Kantor_001762_d4dfb46c95.jpg,225.224,151.456,Terlalu terang
+Pensil,Alat Tulis Kantor,train/130_jpg.rf.2714d199d88422e05f563777bb489577.jpg,images/Pensil/Alat_Tulis_Kantor_001763_cc0ffeca38.jpg,229.284,187.025,Terlalu terang
+Pensil,Alat Tulis Kantor,train/27_jpg.rf.309d8b5cc771e44c99a0b7aff78183bc.jpg,images/Pensil/Alat_Tulis_Kantor_001764_733181d2d3.jpg,239.983,376.978,Terlalu terang
+Pensil,Alat Tulis Kantor,train/231_jpg.rf.3a44ec417bfe6f8c67ef2002ab279ade.jpg,images/Pensil/Alat_Tulis_Kantor_001774_e25b2e8dcf.jpg,222.661,209.344,Terlalu terang
+Pensil,Alat Tulis Kantor,train/63_jpg.rf.3f948aefe7d1366dd2c877d4db6cddab.jpg,images/Pensil/Alat_Tulis_Kantor_001782_ae10977b08.jpg,237.41,117.109,Terlalu terang
+Pensil,Alat Tulis Kantor,train/196_jpg.rf.3aacf899372e58eac09685b27783f59f.jpg,images/Pensil/Alat_Tulis_Kantor_001783_4605e3d4d0.jpg,237.668,288.772,Terlalu terang
+Pensil,Alat Tulis Kantor,train/196_jpg.rf.3aacf899372e58eac09685b27783f59f.jpg,images/Pensil/Alat_Tulis_Kantor_001784_12fae39d06.jpg,245.073,85.272,Terlalu terang
+Pensil,Alat Tulis Kantor,train/196_jpg.rf.3aacf899372e58eac09685b27783f59f.jpg,images/Pensil/Alat_Tulis_Kantor_001785_a9a3336ceb.jpg,242.866,96.064,Terlalu terang
+Pensil,Alat Tulis Kantor,train/68_jpg.rf.2d27960615f89adc8b8d05940df160ef.jpg,images/Pensil/Alat_Tulis_Kantor_001792_fb6f8e3542.jpg,233.042,76.431,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/D8J9U0DFAFOX_jpg.rf.4535292467af7583fa3892d492b125ee.jpg,images/Pemotong/Alat_Tulis_Kantor_001795_f86cebf583.jpg,223.186,203.624,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/RBSOIS7NK0SO_jpg.rf.3fddf7d7c7f27eeaef27908a3e09d10d.jpg,images/Pulpen/Alat_Tulis_Kantor_001801_a77eeb2960.jpg,241.725,542.17,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/KCBMDB4RLCN8_jpg.rf.44ed94576cefdcddc96a606cd46ecf18.jpg,images/Pulpen/Alat_Tulis_Kantor_001802_fa5be33da5.jpg,237.004,240.698,Terlalu terang
+Pensil,Alat Tulis Kantor,train/217_jpg.rf.498ac09e2063f012fece00da088897ab.jpg,images/Pensil/Alat_Tulis_Kantor_001803_70dfb08adf.jpg,228.396,561.212,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/AQ0ESAC3CO5P_jpg.rf.4955f9646ca89df8463c09877021e953.jpg,images/Pemotong/Alat_Tulis_Kantor_001805_e2e7455b2f.jpg,241.764,176.775,Terlalu terang
+Pensil,Alat Tulis Kantor,train/247_jpg.rf.48507cedce789417552a96ad2828b1dd.jpg,images/Pensil/Alat_Tulis_Kantor_001807_c899957cfa.jpg,229.439,512.427,Terlalu terang
+Pensil,Alat Tulis Kantor,train/191_jpg.rf.45bd50493678ae9bdb81eda3dee13289.jpg,images/Pensil/Alat_Tulis_Kantor_001808_f36f61c713.jpg,224.313,182.06,Terlalu terang
+Pensil,Alat Tulis Kantor,train/208_jpg.rf.4bf18e70b73d260727478ecaf18b6601.jpg,images/Pensil/Alat_Tulis_Kantor_001811_88ffeccdb1.jpg,236.281,110.966,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/UK8Q2WN08TX0_jpg.rf.4f39dc36dbd755de9ec908d3c3720714.jpg,images/Pulpen/Alat_Tulis_Kantor_001814_02c737ff2c.jpg,234.955,1069.984,Terlalu terang
+Pensil,Alat Tulis Kantor,train/24_png.rf.4b472f6a2b4533589d991784117e5a91.jpg,images/Pensil/Alat_Tulis_Kantor_001818_8666596034.jpg,17.43,509.677,Terlalu gelap
+Pensil,Alat Tulis Kantor,train/82_jpg.rf.65408773ad28e41a8a37c92ad20faf10.jpg,images/Pensil/Alat_Tulis_Kantor_001821_2c931f7193.jpg,236.077,478.756,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/ACJFFIXYH4Y6_jpg.rf.5f4bcdf96e5ff983f8e4a2d8a05440de.jpg,images/Pemotong/Alat_Tulis_Kantor_001824_fe63554164.jpg,225.911,932.17,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/U7B2C1E1K00S_jpg.rf.61b3cdf28bb88c832ef65311285618f6.jpg,images/Pulpen/Alat_Tulis_Kantor_001825_99d8842d41.jpg,244.448,240.51,Terlalu terang
+Spidol,Alat Tulis Kantor,train/s11_jpg.rf.6693c2681a26833e31a96a75c79492a9.jpg,images/Spidol/Alat_Tulis_Kantor_001827_bdcbe49555.jpg,223.727,587.01,Terlalu terang
+Pensil,Alat Tulis Kantor,train/235_jpg.rf.66c8752683d65a55b01e0f9d745b5830.jpg,images/Pensil/Alat_Tulis_Kantor_001828_d89f7f5061.jpg,229.166,31.886,Terlalu terang
+Pensil,Alat Tulis Kantor,train/235_jpg.rf.66c8752683d65a55b01e0f9d745b5830.jpg,images/Pensil/Alat_Tulis_Kantor_001829_933614667f.jpg,239.756,164.93,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/WZHUUGP905I2_jpg.rf.6f48132d788d23734206465a89fcf9d8.jpg,images/Pulpen/Alat_Tulis_Kantor_001830_8288d3fdcc.jpg,241.789,168.693,Terlalu terang
+Pensil,Alat Tulis Kantor,train/269_jpg.rf.6b0f56f5cf029b984afce54d71f2ccbf.jpg,images/Pensil/Alat_Tulis_Kantor_001831_59b4fd4607.jpg,226.47,424.797,Terlalu terang
+Pensil,Alat Tulis Kantor,train/190_jpg.rf.49437cae53b6ab2fd380a67e8faef27e.jpg,images/Pensil/Alat_Tulis_Kantor_001832_b953e68bce.jpg,234.017,244.142,Terlalu terang
+Pensil,Alat Tulis Kantor,train/190_jpg.rf.49437cae53b6ab2fd380a67e8faef27e.jpg,images/Pensil/Alat_Tulis_Kantor_001833_e10c6578a1.jpg,223.911,345.894,Terlalu terang
+Pensil,Alat Tulis Kantor,train/7_jpg.rf.71e7a49aea92307b70d958734da67e0f.jpg,images/Pensil/Alat_Tulis_Kantor_001855_4bf1f36885.jpg,237.788,108.753,Terlalu terang
+Pensil,Alat Tulis Kantor,train/22_jpg.rf.6d1dc4c2b069c0104095c746e6b2e017.jpg,images/Pensil/Alat_Tulis_Kantor_001865_1fc81b43d3.jpg,220.153,517.42,Terlalu terang
+Pensil,Alat Tulis Kantor,train/53_jpg.rf.71eca5d23ae3f0c44603401b6268390c.jpg,images/Pensil/Alat_Tulis_Kantor_001873_5d0a02cdf2.jpg,220.982,223.608,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/c9_png.rf.75832e48832f55d61f95f7754799f815.jpg,images/Pemotong/Alat_Tulis_Kantor_001874_5a3b379745.jpg,221.286,1556.806,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/2AUYEFG30HR6_jpg.rf.7bfa8734b1a7a3d46ba3fe672d7cb98c.jpg,images/Pulpen/Alat_Tulis_Kantor_001879_f2232330f9.jpg,240.887,310.046,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/VF5P5G1BHR2G_jpg.rf.837d8368da9de271dadfb59822c60f77.jpg,images/Pulpen/Alat_Tulis_Kantor_001881_be05503f46.jpg,237.447,235.726,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/H6FSSBQ7VUE9_jpg.rf.804e1e8ca1fcbc0c4863eea1697431fb.jpg,images/Pulpen/Alat_Tulis_Kantor_001882_b7a2b0642e.jpg,248.455,140.942,Terlalu terang
+Pensil,Alat Tulis Kantor,train/89_jpg.rf.7dc61e5f6cb8c1f89a56ac373840799f.jpg,images/Pensil/Alat_Tulis_Kantor_001885_9471a4a498.jpg,220.857,211.224,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/IZTYDXF4106V_jpg.rf.82c06b52f00eda25b1faa5b4798ff842.jpg,images/Pemotong/Alat_Tulis_Kantor_001891_972bc261ea.jpg,222.489,225.746,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/S7BFF5GIEGPG_jpg.rf.82e6bb9364f6d09dd1725e1ea581e3c7.jpg,images/Pemotong/Alat_Tulis_Kantor_001892_17ed36ba66.jpg,243.795,112.031,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/c8_jpg.rf.7f011f8adc8bbc9ff8f146453b8fc1f3.jpg,images/Pemotong/Alat_Tulis_Kantor_001896_386ea9ebbc.jpg,229.367,1171.249,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/5JXMG1PJON5O_jpg.rf.81e57b3eae895370cef968fb6c2050cb.jpg,images/Pulpen/Alat_Tulis_Kantor_001899_a6bf71b61c.jpg,239.418,176.191,Terlalu terang
+Pensil,Alat Tulis Kantor,train/220_jpg.rf.87897730b47f5afd94aa0dfbc26cfc75.jpg,images/Pensil/Alat_Tulis_Kantor_001902_fb1818a8bb.jpg,228.854,200.549,Terlalu terang
+Pensil,Alat Tulis Kantor,train/69_jpg.rf.7c46a16eb07b4d85696073a1316c87a1.jpg,images/Pensil/Alat_Tulis_Kantor_001903_66c2a0f5c3.jpg,231.208,376.456,Terlalu terang
+Pensil,Alat Tulis Kantor,train/21_jpg.rf.8aab6afd7b8e9e2327629dfec4d27bb1.jpg,images/Pensil/Alat_Tulis_Kantor_001904_fb4423972e.jpg,249.639,196.577,Terlalu terang
+Pensil,Alat Tulis Kantor,train/2_png.rf.88b289fd3f55c457b80e967c0bf23a7b.jpg,images/Pensil/Alat_Tulis_Kantor_001905_57fbc336ea.jpg,227.712,864.88,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/RKU2L9QD69PE_jpg.rf.8ec9f8dc5db2e34c939a6ed2f850034c.jpg,images/Pulpen/Alat_Tulis_Kantor_001906_8978b29ef6.jpg,232.428,230.261,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/WLRYIFI1B0S0_jpg.rf.8c25107bb9f3a1612d4b762f3eaaddc5.jpg,images/Pemotong/Alat_Tulis_Kantor_001907_725d0b4495.jpg,232.479,208.793,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/P4YG09387IU7_jpg.rf.9212e9d6c5b13d3c57d92b62c96516e2.jpg,images/Pemotong/Alat_Tulis_Kantor_001909_184f5c2ee7.jpg,242.749,106.094,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/c10_jpg.rf.91987160358e2e80e73af806a5d7d59c.jpg,images/Pemotong/Alat_Tulis_Kantor_001920_040e1bc206.jpg,233.05,114.695,Terlalu terang
+Pensil,Alat Tulis Kantor,train/64_jpg.rf.95373139d884426bc1ad7632a2dada57.jpg,images/Pensil/Alat_Tulis_Kantor_001923_aa91ae086b.jpg,227.094,209.18,Terlalu terang
+Pensil,Alat Tulis Kantor,train/84_jpg.rf.9c1af2065347d6bc00be1725857eab2a.jpg,images/Pensil/Alat_Tulis_Kantor_001928_9f0562b7a0.jpg,229.068,248.059,Terlalu terang
+Pulpen,Alat Tulis Kantor,train/G4NDJVB8EBFD_jpg.rf.9d20ecc167d7b3081cd7d6e9638fee8b.jpg,images/Pulpen/Alat_Tulis_Kantor_001933_f6be424a77.jpg,241.998,1079.293,Terlalu terang
+Pensil,Alat Tulis Kantor,train/94_jpg.rf.a5b5d5783980708914e5ad52ccae262f.jpg,images/Pensil/Alat_Tulis_Kantor_001938_648d2fafb7.jpg,236.547,205.786,Terlalu terang
+Pensil,Alat Tulis Kantor,train/94_jpg.rf.a5b5d5783980708914e5ad52ccae262f.jpg,images/Pensil/Alat_Tulis_Kantor_001939_069c930a70.jpg,227.23,653.589,Terlalu terang
+Pensil,Alat Tulis Kantor,train/54_jpg.rf.a75bc3533f5dc29a75e39c6ec1b5e9b5.jpg,images/Pensil/Alat_Tulis_Kantor_001941_c1ae298f24.jpg,225.919,515.645,Terlalu terang
+Pensil,Alat Tulis Kantor,train/279_jpg.rf.a4e9bd433d7165b70e7678e379e68c8f.jpg,images/Pensil/Alat_Tulis_Kantor_001943_ee0a067a7e.jpg,228.562,13860.604,Terlalu terang
+Pensil,Alat Tulis Kantor,train/9_jpg.rf.a2dff89c2940010aef066f3d541a36da.jpg,images/Pensil/Alat_Tulis_Kantor_001944_66722ecdbb.jpg,236.551,116.183,Terlalu terang
+Pensil,Alat Tulis Kantor,train/256_jpg.rf.987d2c7803daccaa419c31320425dd6f.jpg,images/Pensil/Alat_Tulis_Kantor_001946_a9eca61d85.jpg,243.292,199.656,Terlalu terang
+Spidol,Alat Tulis Kantor,train/s3_jpg.rf.9cd8e3743ab2f0b222661088bdd59646.jpg,images/Spidol/Alat_Tulis_Kantor_001951_fcceaf9073.jpg,221.174,366.435,Terlalu terang
+Pemotong,Alat Tulis Kantor,train/J3WONCQW6XV5_jpg.rf.a461680f4eb93a98a1b9f86a7e9295ea.jpg,images/Pemotong/Alat_Tulis_Kantor_001953_deb7da24cf.jpg,228.408,445.724,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/H8LNNVF8C8LH_jpg.rf.104bb945020bf340eb629f7191f78bc8.jpg,images/Pulpen/Alat_Tulis_Kantor_001958_d05db482fe.jpg,230.343,644.474,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/CSIZUMP8JN4O_jpg.rf.17fc1a51103069f0c39b6c3d08099108.jpg,images/Pemotong/Alat_Tulis_Kantor_001967_3de66e2852.jpg,227.977,278.282,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/43F8QRO3ZOIM_jpg.rf.1576d373180f009053dfeffc224af1a3.jpg,images/Pulpen/Alat_Tulis_Kantor_001968_820b38acb2.jpg,242.044,232.713,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/4TEEQA1VYJR9_jpg.rf.1c51ea1288dcdba8196e8f57c130e8d8.jpg,images/Pemotong/Alat_Tulis_Kantor_001970_675eacae42.jpg,237.495,199.048,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/DAVLNP3ET99D_jpg.rf.1d1432ef20ba4a78c4b9c4d37b394956.jpg,images/Pemotong/Alat_Tulis_Kantor_001976_8656e32858.jpg,242.355,205.997,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/61USVA9SKV68_jpg.rf.44f385b84a89dca42a510dacea6abc14.jpg,images/Pulpen/Alat_Tulis_Kantor_001989_9a1999d200.jpg,244.983,1124.193,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/30_png.rf.48934a739dc9e687e5cc04f98cfb8bf2.jpg,images/Pensil/Alat_Tulis_Kantor_001995_ccdf810b0e.jpg,232.252,2592.965,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/401-1-_jpg.rf.613f54401c05a0762cce861769019390.jpg,images/Pensil/Alat_Tulis_Kantor_002003_34cc0936e8.jpg,229.876,652.584,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/34_png.rf.5fbdec32864b15217f9da0be7e03a1bc.jpg,images/Pensil/Alat_Tulis_Kantor_002004_d287e86489.jpg,240.754,548.14,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/6Z4MP4MD8CA8_jpg.rf.530305c5d5ab0690b9749e2ea25ce899.jpg,images/Pulpen/Alat_Tulis_Kantor_002005_81ea6b893b.jpg,248.435,529.837,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/7WFEITBYPQAX_jpg.rf.5ef25de74565fdedfff1dbb6ddc7c697.jpg,images/Pemotong/Alat_Tulis_Kantor_002008_39d6eb6fde.jpg,230.229,476.048,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/212_jpg.rf.5f46e99016d751c3e9070b70bfeeb80b.jpg,images/Pensil/Alat_Tulis_Kantor_002009_f2f927c716.jpg,242.474,55.496,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/303DMHT41H5M_jpg.rf.78c0b1d2761a51a727480303d0ef5427.jpg,images/Pulpen/Alat_Tulis_Kantor_002018_53bdb1e285.jpg,245.83,174.329,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/176_jpg.rf.8922a56ef62a2be707d081663394cadd.jpg,images/Pensil/Alat_Tulis_Kantor_002019_949d82a05b.jpg,220.6,468.829,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/36_png.rf.7f7f7428f47831804fe9a9f8d5dea429.jpg,images/Pensil/Alat_Tulis_Kantor_002027_3807adc242.jpg,225.679,498.69,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/c2_jpg.rf.84be3a213b6228ccfecbdab3469cf686.jpg,images/Pemotong/Alat_Tulis_Kantor_002029_2577a2f2ee.jpg,231.874,511.378,Terlalu terang
+Spidol,Alat Tulis Kantor,valid/s9_jpg.rf.ad066cd1e6d8be0162555891aa9af067.jpg,images/Spidol/Alat_Tulis_Kantor_002035_cf8508f921.jpg,223.749,321.179,Terlalu terang
+Spidol,Alat Tulis Kantor,valid/s9_jpg.rf.ad066cd1e6d8be0162555891aa9af067.jpg,images/Spidol/Alat_Tulis_Kantor_002038_54d871d720.jpg,222.577,303.753,Terlalu terang
+Spidol,Alat Tulis Kantor,valid/s9_jpg.rf.ad066cd1e6d8be0162555891aa9af067.jpg,images/Spidol/Alat_Tulis_Kantor_002039_39ed1a516d.jpg,221.643,380.924,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/ZO6ROFELJWNN_jpg.rf.9c5caf43d31a0756522fa0a879f99f7d.jpg,images/Pulpen/Alat_Tulis_Kantor_002041_31e8727789.jpg,247.326,219.874,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/289_jpg.rf.9f7d7cad004547c731a55ffc0d821595.jpg,images/Pensil/Alat_Tulis_Kantor_002042_32612792c9.jpg,238.549,184.703,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/289_jpg.rf.9f7d7cad004547c731a55ffc0d821595.jpg,images/Pensil/Alat_Tulis_Kantor_002043_da085bc1c4.jpg,235.046,346.074,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/80_jpg.rf.d8a440bf5b92e8f6f623c62bc4756acf.jpg,images/Pensil/Alat_Tulis_Kantor_002044_5ed1011bfc.jpg,220.428,714.183,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/UZMIY8ECLM09_jpg.rf.d6fa6fa021477a8c95ff4edada312dc5.jpg,images/Pulpen/Alat_Tulis_Kantor_002048_597a018792.jpg,249.315,402.977,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/23_jpg.rf.d7c6b9fa6e939cf4354a9de99364512a.jpg,images/Pensil/Alat_Tulis_Kantor_002049_673f2763ba.jpg,230.418,160.055,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/261_jpg.rf.9a81ef6e69bfecf8c0111ca0daf1c117.jpg,images/Pensil/Alat_Tulis_Kantor_002051_5fe935cca8.jpg,239.444,390.877,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/T5B2K0SKM5IP_jpg.rf.ceb5f8e082024c4a74821773fc2cc487.jpg,images/Pemotong/Alat_Tulis_Kantor_002053_ab1cfeeb0b.jpg,221.8,566.106,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/KCMWWYKJTUQW_jpg.rf.dae01f5ad5f38023cae9382385b5a20e.jpg,images/Pulpen/Alat_Tulis_Kantor_002056_a699a11b67.jpg,233.981,640.65,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/6CN12KW1Q7Y9_jpg.rf.e4dff5c6d3aea9bce9f481f72c0087f0.jpg,images/Pulpen/Alat_Tulis_Kantor_002057_28454a08ef.jpg,245.492,180.942,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/76_jpg.rf.e2785cdd5f207c196d0af5c9d580a6d7.jpg,images/Pensil/Alat_Tulis_Kantor_002063_457e3d9cb8.jpg,241.374,170.991,Terlalu terang
+Spidol,Alat Tulis Kantor,valid/s12_jpg.rf.eb9c85fe17b9c8a16e71b5e329dcc5f0.jpg,images/Spidol/Alat_Tulis_Kantor_002064_b8dd98cc41.jpg,223.973,579.116,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/75_jpg.rf.f762402089dbb2bb8291e70db981e6c9.jpg,images/Pensil/Alat_Tulis_Kantor_002065_357fc0f3a6.jpg,228.493,138.309,Terlalu terang
+Pulpen,Alat Tulis Kantor,valid/ERH1RU1XJL5U_jpg.rf.f3d3fff970df547725e129bf76876d45.jpg,images/Pulpen/Alat_Tulis_Kantor_002067_edc1b48f56.jpg,241.791,587.185,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/165_jpg.rf.db411563d3ec3fabb87d9ad276978bf3.jpg,images/Pensil/Alat_Tulis_Kantor_002068_3ee418af14.jpg,225.501,562.688,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/CKIFX7F0ZI7B_jpg.rf.eba620d6226d2e887a45435dcc761607.jpg,images/Pemotong/Alat_Tulis_Kantor_002070_23e49ec38d.jpg,233.69,150.426,Terlalu terang
+Pemotong,Alat Tulis Kantor,valid/VQ11WZFSH3WS_jpg.rf.bbe08496519b71cdb9b457b3250f867f.jpg,images/Pemotong/Alat_Tulis_Kantor_002071_a06020bde9.jpg,231.708,147.264,Terlalu terang
+Pensil,Alat Tulis Kantor,valid/280_jpg.rf.df57798cf72c9bb45444de1c540a1812.jpg,images/Pensil/Alat_Tulis_Kantor_002072_de7e4ba286.jpg,223.7,1229.926,Terlalu terang
+Tipe-X,Correction Tape,test/whisperptcorrectiontape_12_LRG_jpg.rf.2ea1f1ddb90ab73229844e2571c58116.jpg,images/Tipe-X/Correction_Tape_002077_09584d68bc.jpg,238.265,198.531,Terlalu terang
+Tipe-X,Correction Tape,test/ryuje0_3388_jpg.rf.0ffb8f45f60a202e013da1a553462ea3.jpg,images/Tipe-X/Correction_Tape_002082_fa4a95bf2a.jpg,226.696,137.487,Terlalu terang
+Tipe-X,Correction Tape,test/------8-_jpg.rf.37e178101998c23841a837c2abd629b0.jpg,images/Tipe-X/Correction_Tape_002083_60d675be63.jpg,210.362,14.703,Potensi buram
+Tipe-X,Correction Tape,test/------8-_jpg.rf.37e178101998c23841a837c2abd629b0.jpg,images/Tipe-X/Correction_Tape_002084_7166c0d5f3.jpg,209.549,18.845,Potensi buram
+Tipe-X,Correction Tape,test/re-write-correction-tape-ct-07-5mmx6m-blue-blue_jpg.rf.8af0337818717e3bce0a208bdbafaf7a.jpg,images/Tipe-X/Correction_Tape_002088_d8096334b4.jpg,231.301,244.136,Terlalu terang
+Tipe-X,Correction Tape,test/Taiwan-SDI-Press-Click-Correction-Tape-Refillable-5mm-6m-Translucent-Quality-Stationery-Kids-School-Office-Supplies_jpg.rf.430eaef89fba5670ea69bc7ac767cd8d.jpg,images/Tipe-X/Correction_Tape_002091_cf45d822fe.jpg,220.086,1897.744,Terlalu terang
+Tipe-X,Correction Tape,test/----_jpg.rf.7e27c56808215b65f45e1e9e39e552ad.jpg,images/Tipe-X/Correction_Tape_002096_1ebe7024f9.jpg,247.874,190.894,Terlalu terang
+Tipe-X,Correction Tape,test/s-l500_jpg.rf.45eced3d3feda45d200f3a2fe0c38dad.jpg,images/Tipe-X/Correction_Tape_002097_8631d52531.jpg,228.78,798.385,Terlalu terang
+Tipe-X,Correction Tape,test/s-l500_jpg.rf.45eced3d3feda45d200f3a2fe0c38dad.jpg,images/Tipe-X/Correction_Tape_002098_0937316596.jpg,232.186,42.379,Terlalu terang
+Tipe-X,Correction Tape,test/s-l500_jpg.rf.45eced3d3feda45d200f3a2fe0c38dad.jpg,images/Tipe-X/Correction_Tape_002099_c5cbbb34d3.jpg,221.192,53.764,Terlalu terang
+Tipe-X,Correction Tape,test/s-l500_jpg.rf.45eced3d3feda45d200f3a2fe0c38dad.jpg,images/Tipe-X/Correction_Tape_002100_1c3eb3e3f1.jpg,223.538,42.062,Terlalu terang
+Tipe-X,Correction Tape,test/120820_61155067_jpg.rf.9079ae3e178d5227b3be6889edfc7777.jpg,images/Tipe-X/Correction_Tape_002101_eaf1918132.jpg,232.8,259.335,Terlalu terang
+Tipe-X,Correction Tape,test/front_900b5_igmsc_jpg.rf.9107dcf591fdfc9576a52d2997e49050.jpg,images/Tipe-X/Correction_Tape_002103_4cf33de547.jpg,235.349,185.733,Terlalu terang
+Tipe-X,Correction Tape,test/Tombow-Mono-Air-Touch-5-Correction-Tape-5mm-x-10m-Pink-Body-1_jpg.rf.8c7d9467fd718015e4445dae0c4bc509.jpg,images/Tipe-X/Correction_Tape_002105_dbc69b4c44.jpg,236.571,325.343,Terlalu terang
+Tipe-X,Correction Tape,test/TOMBOW-MONO-2WAY-Eraser-Correction-Tape-Dual-use-Erasers-For-Fids-Rubber-Kawaii-School-Supplies-Japanese_jpg.rf.c55c0278279c8bc87ae78e3268c997cf.jpg,images/Tipe-X/Correction_Tape_002142_c624eee55d.jpg,225.628,1045.854,Terlalu terang
+Tipe-X,Correction Tape,test/TOMBOW-MONO-2WAY-Eraser-Correction-Tape-Dual-use-Erasers-For-Fids-Rubber-Kawaii-School-Supplies-Japanese_jpg.rf.c55c0278279c8bc87ae78e3268c997cf.jpg,images/Tipe-X/Correction_Tape_002143_dc785b0339.jpg,225.222,1066.061,Terlalu terang
+Tipe-X,Correction Tape,test/TOMBOW-MONO-2WAY-Eraser-Correction-Tape-Dual-use-Erasers-For-Fids-Rubber-Kawaii-School-Supplies-Japanese_jpg.rf.c55c0278279c8bc87ae78e3268c997cf.jpg,images/Tipe-X/Correction_Tape_002144_84b703f055.jpg,221.647,2252.526,Terlalu terang
+Tipe-X,Correction Tape,test/41241ecd788b1cdbe8ca7629b987dc14_jpg.rf.f8e3e1bc1a8ef205491a1644bd03fca7.jpg,images/Tipe-X/Correction_Tape_002148_651527266f.jpg,222.937,562.145,Terlalu terang
+Tipe-X,Correction Tape,test/------4-_jpg.rf.db9461248ea558c9a190d35faffaac19.jpg,images/Tipe-X/Correction_Tape_002149_61fffe74ee.jpg,223.193,702.659,Terlalu terang
+Tipe-X,Correction Tape,train/506-red-scaled_jpg.rf.02528f965b6747ae3ab8af80c75e93f8.jpg,images/Tipe-X/Correction_Tape_002159_ad3525f221.jpg,220.848,1712.167,Terlalu terang
+Tipe-X,Correction Tape,train/2352885_jpg.rf.082f7c128dd80d542684195f851468a4.jpg,images/Tipe-X/Correction_Tape_002161_1c5d83c9f4.jpg,235.797,1288.029,Terlalu terang
+Tipe-X,Correction Tape,train/correction-tapes-500x500_jpg.rf.0770ee9687ee5fbdaf9b33ed6ce48971.jpg,images/Tipe-X/Correction_Tape_002163_c566891051.jpg,224.922,86.787,Terlalu terang
+Tipe-X,Correction Tape,train/correction-tapes-500x500_jpg.rf.0770ee9687ee5fbdaf9b33ed6ce48971.jpg,images/Tipe-X/Correction_Tape_002165_733e66979f.jpg,223.711,153.76,Terlalu terang
+Tipe-X,Correction Tape,train/correction-tapes-500x500_jpg.rf.0770ee9687ee5fbdaf9b33ed6ce48971.jpg,images/Tipe-X/Correction_Tape_002166_a87d764b27.jpg,227.717,185.667,Terlalu terang
+Tipe-X,Correction Tape,train/3575642814_l_jpg.rf.0a7ed2826c76e069094fe8e18e4c8b71.jpg,images/Tipe-X/Correction_Tape_002168_2548f0084b.jpg,238.19,769.179,Terlalu terang
+Tipe-X,Correction Tape,train/61UerOc-wXL-_AC_UL320__jpg.rf.13128874ae466d14affd349c457d6c71.jpg,images/Tipe-X/Correction_Tape_002173_1d76e1f0d0.jpg,234.071,350.694,Terlalu terang
+Tipe-X,Correction Tape,train/images--13-_jpg.rf.17a5cbea217344d479bea3defd6a7558.jpg,images/Tipe-X/Correction_Tape_002179_3138e38484.jpg,227.716,314.709,Terlalu terang
+Tipe-X,Correction Tape,train/images_jpg.rf.25185ea61509e61fb3874db5fce7d87a.jpg,images/Tipe-X/Correction_Tape_002180_733422c64d.jpg,234.844,87.706,Terlalu terang
+Tipe-X,Correction Tape,train/main_correcting_750x750_png.rf.180c93282e7e2141a2a2ad144991eb8c.jpg,images/Tipe-X/Correction_Tape_002181_afcb1931f7.jpg,228.846,1288.319,Terlalu terang
+Tipe-X,Correction Tape,train/csm_CorrectionTape_YSE_ClearCase_c84ec9e142_jpg.rf.37c4b15f1d391b67586d176b9f87722a.jpg,images/Tipe-X/Correction_Tape_002182_434358aa3d.jpg,226.645,1862.061,Terlalu terang
+Tipe-X,Correction Tape,train/40984_jpg.rf.337cb524952eb6c7eba3be3188f0e11a.jpg,images/Tipe-X/Correction_Tape_002196_3b9b12107d.jpg,221.341,519.876,Terlalu terang
+Tipe-X,Correction Tape,train/d28aa189da24ad826a110f87792c7f8e_jpg.rf.21fa449e91437deb4e5985d5224b5ad4.jpg,images/Tipe-X/Correction_Tape_002200_955f268e48.jpg,220.151,1026.734,Terlalu terang
+Tipe-X,Correction Tape,train/d28aa189da24ad826a110f87792c7f8e_jpg.rf.21fa449e91437deb4e5985d5224b5ad4.jpg,images/Tipe-X/Correction_Tape_002201_94880c466c.jpg,227.156,786.55,Terlalu terang
+Tipe-X,Correction Tape,train/correction_jpg.rf.403c9d6fd34a6e52ee36d4e4f4735d83.jpg,images/Tipe-X/Correction_Tape_002204_4df33abfa1.jpg,230.028,306.346,Terlalu terang
+Tipe-X,Correction Tape,train/correction_jpg.rf.403c9d6fd34a6e52ee36d4e4f4735d83.jpg,images/Tipe-X/Correction_Tape_002205_16406615b8.jpg,235.586,292.906,Terlalu terang
+Tipe-X,Correction Tape,train/correction_jpg.rf.403c9d6fd34a6e52ee36d4e4f4735d83.jpg,images/Tipe-X/Correction_Tape_002206_3f7e491c25.jpg,231.713,293.973,Terlalu terang
+Tipe-X,Correction Tape,train/images--3-_jpg.rf.4f424248538b5c0ca9fa7adaf0d90101.jpg,images/Tipe-X/Correction_Tape_002214_4e9aa7a333.jpg,228.148,1080.334,Terlalu terang
+Tipe-X,Correction Tape,train/d-sdict315_jpg.rf.56b5cf169065a8288eaf5f4fc66f3abf.jpg,images/Tipe-X/Correction_Tape_002219_f909765399.jpg,233.206,629.985,Terlalu terang
+Tipe-X,Correction Tape,train/images--23-_jpg.rf.60acd54b409986a301c8bd8c7292ecc5.jpg,images/Tipe-X/Correction_Tape_002228_7d39975535.jpg,228.166,88.381,Terlalu terang
+Tipe-X,Correction Tape,train/2207842_jpg.rf.6ac522de1ac12b9c86fe3d61b99aabe6.jpg,images/Tipe-X/Correction_Tape_002234_557169d900.jpg,220.941,850.23,Terlalu terang
+Tipe-X,Correction Tape,train/ACC_CTD_1_jpg.rf.6e697f76ce28ee4719c550df90fb4742.jpg,images/Tipe-X/Correction_Tape_002236_74e8606d81.jpg,241.436,99.945,Terlalu terang
+Tipe-X,Correction Tape,train/plus-correction-tape-5-mm-x-8-m-b0i2_600_jpg.rf.456487101f02a1cace381574f90a7d48.jpg,images/Tipe-X/Correction_Tape_002237_039832e359.jpg,231.965,347.836,Terlalu terang
+Tipe-X,Correction Tape,train/41NsgGfsVkL-_AC_SL1477__jpg.rf.52a3d0a8b3148477577044a7c46c63cb.jpg,images/Tipe-X/Correction_Tape_002240_d63dacff80.jpg,246.48,185.648,Terlalu terang
+Tipe-X,Correction Tape,train/4aec1f43cbce0fca4bfdfd2fe9c65f66_jpg.rf.679de9720c11b927fc63ce3e03772954.jpg,images/Tipe-X/Correction_Tape_002241_e2bde33f39.jpg,232.087,797.252,Terlalu terang
+Tipe-X,Correction Tape,train/4aec1f43cbce0fca4bfdfd2fe9c65f66_jpg.rf.679de9720c11b927fc63ce3e03772954.jpg,images/Tipe-X/Correction_Tape_002242_aa677f06f0.jpg,222.282,884.827,Terlalu terang
+Tipe-X,Correction Tape,train/4aec1f43cbce0fca4bfdfd2fe9c65f66_jpg.rf.679de9720c11b927fc63ce3e03772954.jpg,images/Tipe-X/Correction_Tape_002243_dd69333a2e.jpg,230.051,556.952,Terlalu terang
+Tipe-X,Correction Tape,train/correction-tape-isolated-white-background-correction-tape-isolated-white-148050038_jpg.rf.710b222f54abca4aa2e74c5ffa24784c.jpg,images/Tipe-X/Correction_Tape_002244_0aabba0788.jpg,220.942,1586.595,Terlalu terang
+Tipe-X,Correction Tape,train/images--25-_jpg.rf.864f7794bd56717c5551e21b37eeb9d4.jpg,images/Tipe-X/Correction_Tape_002250_b34a116bb6.jpg,220.339,534.221,Terlalu terang
+Tipe-X,Correction Tape,train/correction-tape-dispenser-19125847_jpg.rf.87eba8e711d310b97c7972e4186746bf.jpg,images/Tipe-X/Correction_Tape_002256_74fdd21524.jpg,222.076,701.167,Terlalu terang
+Tipe-X,Correction Tape,train/OFM1311470_X2_jpg.rf.9e6f4138be7a134dee2f8fbdc925a175.jpg,images/Tipe-X/Correction_Tape_002257_3cb06112e1.jpg,237.307,605.624,Terlalu terang
+Tipe-X,Correction Tape,train/M-G-School-Supplies-8m-5mm-Evo-Super-Strong-Correction-Tape-with-No-Mess_jpg.rf.9fd5d069c13d488b1a0c919da4423db7.jpg,images/Tipe-X/Correction_Tape_002258_583d189a47.jpg,221.613,237.851,Terlalu terang
+Tipe-X,Correction Tape,train/M-G-School-Supplies-8m-5mm-Evo-Super-Strong-Correction-Tape-with-No-Mess_jpg.rf.9fd5d069c13d488b1a0c919da4423db7.jpg,images/Tipe-X/Correction_Tape_002259_92d1e8ade7.jpg,234.176,75.808,Terlalu terang
+Tipe-X,Correction Tape,train/M-G-School-Supplies-8m-5mm-Evo-Super-Strong-Correction-Tape-with-No-Mess_jpg.rf.9fd5d069c13d488b1a0c919da4423db7.jpg,images/Tipe-X/Correction_Tape_002260_b0a197f2a2.jpg,231.678,83.513,Terlalu terang
+Tipe-X,Correction Tape,train/images--5-_jpg.rf.aa736474592f61e20b53a153cbd561b2.jpg,images/Tipe-X/Correction_Tape_002264_07107bd003.jpg,224.908,397.084,Terlalu terang
+Tipe-X,Correction Tape,train/images--26-_jpg.rf.97e086c7f4df624258fdd28128c097c7.jpg,images/Tipe-X/Correction_Tape_002265_d0d5275bf5.jpg,239.026,348.442,Terlalu terang
+Tipe-X,Correction Tape,train/28-1076_xl_1_jpg.rf.87b9ff1ee1db78dd273fd00305d92e1d.jpg,images/Tipe-X/Correction_Tape_002266_5c8593b696.jpg,224.532,1226.083,Terlalu terang
+Tipe-X,Correction Tape,train/9c8116c29b420993462b3e4ba507054c_jpg.rf.aa2a2f62a3433fc818828aee3af7d3cc.jpg,images/Tipe-X/Correction_Tape_002267_f3a77f452b.jpg,228.616,623.459,Terlalu terang
+Tipe-X,Correction Tape,train/4548718602469_400_jpg.rf.aab4129bdda178f0b35001029de3bc16.jpg,images/Tipe-X/Correction_Tape_002270_bec3c5c507.jpg,237.225,509.087,Terlalu terang
+Tipe-X,Correction Tape,train/4794_jpg.rf.9edde11b039b7a6a5c4b381e2e6f09f9.jpg,images/Tipe-X/Correction_Tape_002271_ff6db9c98a.jpg,240.41,2010.128,Terlalu terang
+Tipe-X,Correction Tape,train/40972_jpg.rf.a4b637ff8b914f695bd14de08265f951.jpg,images/Tipe-X/Correction_Tape_002273_e62a511b6f.jpg,230.198,531.907,Terlalu terang
+Tipe-X,Correction Tape,train/Pink-Color-Correction-Tape-for-School-Girls_jpg.rf.acd53e7aafb0d129a924d2e9de42941a.jpg,images/Tipe-X/Correction_Tape_002276_9ead3c32ed.jpg,225.856,279.058,Terlalu terang
+Tipe-X,Correction Tape,train/OFM1007104_X2_jpg.rf.beb713051c3d8a164ed9e635c581ec21.jpg,images/Tipe-X/Correction_Tape_002280_23dffbad38.jpg,239.377,387.324,Terlalu terang
+Tipe-X,Correction Tape,train/atech-correction-tape-at68--1-_jpg.rf.bf4c007ea9b5e18e22cb55a5218bcb6d.jpg,images/Tipe-X/Correction_Tape_002290_d61c2c4464.jpg,231.391,1408.194,Terlalu terang
+Tipe-X,Correction Tape,train/images--29-_jpg.rf.c70801a7e30ea3ea3291da81f40180c6.jpg,images/Tipe-X/Correction_Tape_002291_7ef95b7768.jpg,237.763,375.843,Terlalu terang
+Tipe-X,Correction Tape,train/OFM1311430_jpg.rf.d28587f9a1e3e72c6fca15b3de641600.jpg,images/Tipe-X/Correction_Tape_002292_ceb4d7622a.jpg,235.973,285.355,Terlalu terang
+Tipe-X,Correction Tape,train/de70b883c7fb398873b6555e7a3c824c_jpg.rf.d07cd40e2010232e24140be7d4320c44.jpg,images/Tipe-X/Correction_Tape_002297_d279294b59.jpg,235.434,465.368,Terlalu terang
+Tipe-X,Correction Tape,train/hot1524813926324_jpg.rf.cce564be334f7743eb1ed12f11dc3ae4.jpg,images/Tipe-X/Correction_Tape_002299_66c7472582.jpg,223.111,86.427,Terlalu terang
+Tipe-X,Correction Tape,train/71AUkEs8VhL-_AC_SL1500__jpg.rf.cae21f11fde8a38c908521adf5cad696.jpg,images/Tipe-X/Correction_Tape_002302_c0dd536abd.jpg,222.788,783.081,Terlalu terang
+Tipe-X,Correction Tape,train/2f5bb79abb5a96b33677481d94142b39874b4347_original_jpeg.rf.df5d647e98dbb79fe7b23e4abce5bb66.jpg,images/Tipe-X/Correction_Tape_002304_22428cf312.jpg,222.256,363.662,Terlalu terang
+Tipe-X,Correction Tape,train/correction-tape-250x250_jpg.rf.db1cefa7d08af7bf0a42e5c89ad32009.jpg,images/Tipe-X/Correction_Tape_002310_f3d6b27d1a.jpg,231.861,178.778,Terlalu terang
+Tipe-X,Correction Tape,train/item03_jpg.rf.c70f9c8b572529e7fc5696f43b57c6cb.jpg,images/Tipe-X/Correction_Tape_002311_34462949be.jpg,234.676,811.895,Terlalu terang
+Tipe-X,Correction Tape,train/Plus-Correction-Tape-MR2-Whiper-Slide-5mm-12m-Pink_png.rf.c097911b3174de88838bddac01dda6f7.jpg,images/Tipe-X/Correction_Tape_002312_eb90e51d82.jpg,231.335,410.04,Terlalu terang
+Tipe-X,Correction Tape,train/images--12-_jpg.rf.d58ddc806be134f8a238d306b8d3d254.jpg,images/Tipe-X/Correction_Tape_002314_781546196f.jpg,227.646,215.042,Terlalu terang
+Tipe-X,Correction Tape,train/f2d368b2-2fd3-4e12-9d30-5c93941ef388-009b1299e7e2fb5f4025a7d2452fe3e4_jpeg.rf.fb23d83b6140680d2ad35575b38d78eb.jpg,images/Tipe-X/Correction_Tape_002315_0614eb5a71.jpg,220.345,1054.447,Terlalu terang
+Tipe-X,Correction Tape,train/images--8-_jpg.rf.ed26ab92c29fd646cfa2cf1aa113ffa6.jpg,images/Tipe-X/Correction_Tape_002316_e0d6897d78.jpg,233.156,720.093,Terlalu terang
+Tipe-X,Correction Tape,train/------2022-06-01-071118_png.rf.e7d10c49801add960bf4b3ffd4b6874a.jpg,images/Tipe-X/Correction_Tape_002318_6d29acff38.jpg,225.792,15.037,Terlalu terang; Potensi buram
+Tipe-X,Correction Tape,train/------2022-06-01-071118_png.rf.e7d10c49801add960bf4b3ffd4b6874a.jpg,images/Tipe-X/Correction_Tape_002319_b29ae55b73.jpg,232.887,16.201,Terlalu terang; Potensi buram
+Tipe-X,Correction Tape,train/images--3-_jpg.rf.fce8962390a6971eaf5032ce7a2a3986.jpg,images/Tipe-X/Correction_Tape_002326_3b78008c94.jpg,231.635,668.645,Terlalu terang
+Tipe-X,Correction Tape,train/OFM1311390_jpg.rf.ef412bd282f09c003f5c6e2c5297027b.jpg,images/Tipe-X/Correction_Tape_002328_35ff98d04b.jpg,235.251,868.783,Terlalu terang
+Tipe-X,Correction Tape,train/41CFnvNSg5L_jpg.rf.f5f33d51fffa70a544905cee6e3839eb.jpg,images/Tipe-X/Correction_Tape_002329_560e5c295f.jpg,229.432,3236.111,Terlalu terang
+Tipe-X,Correction Tape,train/images--6-_jpg.rf.e731283f628ca181a891e92f7edf1e86.jpg,images/Tipe-X/Correction_Tape_002331_048d602e5c.jpg,232.26,312.311,Terlalu terang
+Tipe-X,Correction Tape,train/images--22-_jpg.rf.fef002a683c3a8883eea802ee60f82dc.jpg,images/Tipe-X/Correction_Tape_002334_a623acea4f.jpg,223.975,574.287,Terlalu terang
+Tipe-X,Correction Tape,train/images--30-_jpg.rf.d4cd8153772aaa999d62b01579497fbd.jpg,images/Tipe-X/Correction_Tape_002335_958291e441.jpg,231.331,727.404,Terlalu terang
+Pensil,Dataset_ATK,Dataset_ATK/Pensil/PENSIL_0016.jpg,images/Pensil/Dataset_ATK_002382_b0b223c995.jpg,143.115,19.049,Potensi buram
+Pensil,Dataset_ATK,Dataset_ATK/Pensil/PENSIL_0024.jpg,images/Pensil/Dataset_ATK_002390_9b97abb7a5.jpg,154.609,15.542,Potensi buram
+Spidol,Dataset_ATK,Dataset_ATK/Spidol/SPIDOL_0019.jpg,images/Spidol/Dataset_ATK_002445_65bce47613.jpg,152.261,19.224,Potensi buram
+Spidol,Dataset_ATK,Dataset_ATK/Spidol/SPIDOL_0024.jpg,images/Spidol/Dataset_ATK_002450_b97aa42665.jpg,151.747,18.481,Potensi buram

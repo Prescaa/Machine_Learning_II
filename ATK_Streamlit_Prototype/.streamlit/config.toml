@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#1677A8"
+font = "sans serif"
+showWidgetBorder = true
+
+[theme.light]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F3F7FB"
+textColor = "#172B49"
+borderColor = "#D9E3EF"
+chartCategoricalColors = ["#1D5D91", "#087E83", "#6D8CC5"]
+
+[theme.dark]
+backgroundColor = "#101B2D"
+secondaryBackgroundColor = "#192940"
+textColor = "#E7EEF8"
+borderColor = "#344A65"
+chartCategoricalColors = ["#78AEE8", "#55C9BC", "#B0BFF0"]

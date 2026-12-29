@@ -1,0 +1,9 @@
+{
+    "model": "ResNet18_Comparator",
+    "best_epoch": 8,
+    "test_accuracy": 0.8888888888888888,
+    "test_precision_macro": 0.8980187928014015,
+    "test_recall_macro": 0.888888888888889,
+    "test_f1_macro": 0.8891336650576644,
+    "test_f1_weighted": 0.8891336650576643
+}
